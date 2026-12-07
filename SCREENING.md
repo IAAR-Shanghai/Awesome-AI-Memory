@@ -1,6 +1,6 @@
 # 论文收录规则 / Paper screening policy
 
-Policy version: **2026-10-09**
+Policy version: **2026-12-07**
 
 ## 标题与摘要入口门槛
 
@@ -19,7 +19,23 @@ Policy version: **2026-10-09**
 
 1. **Agent Memory**：语言模型或多模态语言模型智能体的语义、情节、长期、共享或流程记忆。论文必须具体研究记忆的形成、写入、组织、召回、更新、压缩、遗忘或治理，不能只是系统中附带一个 memory 模块。
 2. **语言模型内部记忆机制**：参数、隐状态、循环状态或注意力中的信息存储、保持、寻址、召回、干扰或遗忘。须有明确的语言模型研究对象、实验或直接针对语言模型的理论分析；不设置任意参数规模门槛。
-3. **上述记忆的专门评测、安全研究或综述**：其研究问题必须直接针对记忆能力或记忆生命周期。负结果、理论和概念性工作可以收录，但摘要必须准确标明证据类型与局限。
+3. **上述记忆的专门评测、安全研究或综述**：其研究问题必须直接针对记忆能力或记忆生命周期。负结果和理论工作可以收录，但须通过下述证据门槛；纯概念、观点和倡议不进入自动收录。
+
+## 精选准入：贡献、证据、正文三道硬门槛
+
+通过入口和范围检查后，还须同时满足以下要求。**相关不等于值得收录；证据不足不能靠介绍文案补足。** 不设最低篇数或机械名额，不以作者、机构、引用量或会议级别代替证据。
+
+1. **独立的记忆贡献**：指出具体的新记忆机制、生命周期方法、诊断发现或专门评测贡献，列出最接近的已有工作及实质差别。贡献应能帮助读者理解或改进记忆本身。仅把现成记忆库、RAG、历史拼接、场景图、技能库或压缩组件用于新应用，换任务/模型/名称，或组合多个现成模块，不足以入库。具身、长视频、GUI、代码和多智能体应用执行同一标准；模型报告中附带记忆模块也不例外。
+2. **可以归因于记忆的证据**：经验研究必须有直接针对记忆的对照/消融或干预，以及适用的强记忆基线（或机制研究中的合理参照），交代控制了什么、测试条件、实际数字及限制。只有整套系统相对弱基线的总分提升，或同时改变规划器、模型、训练、工具而无法分离记忆作用，不通过。少量演示、主观有用性、营销结果或一个玩具例子不足以支撑一般性结论；证据须在与主张相称的独立任务/条件、重复试验或敏感性分析中成立。负结果同样按实验设计而非正向涨分判断。
+3. **正文核实**：每篇新增至少阅读与记忆贡献直接相关的方法、实验/分析、局限章节；理论读定义、假设、证明，综述读检索/纳入方法和综合分析。记录具体章节、表/图/定理/页码、正文原文引文、官方正文链接及 SHA-256。**仅摘要阅读不得 include**，PDF 下载、页数解析也不算正文核验。正文可用于否定或确认入口判断，不可补造标题/摘要中不存在的核心记忆主题。
+
+证据类型必须明确选一种，不得为了逃避实验要求把系统提案改标理论或综述：
+
+- `empirical`：方法、模型、系统、数据集/基准、安全、机制实验及负结果。专门评测须证明测到的是记忆能力，交代泄漏/干扰因素控制、强基线及有区分度的分析；纯数据规模不够。
+- `theoretical`：有明确形式化命题、假设、可定位证明，以及与语言模型记忆的直接映射和适用边界。类比、设想、设计宣言不算理论证据。
+- `systematic_review`：面向记忆的系统性综述，交代可核验的检索范围、检索/纳入方法、覆盖情况，并提供超出论文列表的比较框架、证据综合或缺口分析。新闻盘点、立场文章、白皮书和叙述性展望不通过自动收录。
+
+缺少这些证据但有具体可补核来源时 `hold`，写明待补章节、实验或版本；明确只是应用集成、无独立贡献或正文确认验证不足则 `exclude`。不把所有边界候选一律转成 hold，不因赶进度降低标准或批量套模板。
 
 ## 流程技能的额外门槛
 
@@ -46,12 +62,22 @@ Policy version: **2026-10-09**
 - `include`：通过标题/摘要入口门槛，直接相关，以上问题有具体来源支持。记录官方原始 `abstract`、来自标题或摘要且含 `memory`/`memories` 的原文片段 `memory_focus_quote`，以及说明该片段为何体现核心研究问题的 `memory_focus_reason`。不能引用自己生成的摘要作为主题证据。
 - `exclude`：明确不符合，记录逐篇原因。
 - `hold`：对象、机制或证据不清楚；暂不进入 README。必要时读正文相关部分，再决定，不能靠猜测补齐。
-- 如只阅读摘要，写 `reading_scope: abstract`；阅读部分正文写 `abstract_and_selected_sections` 并列出章节。只有实际全文阅读才能写 `full_text`。不得把 PDF 下载或摘要核验称为全文核验。
+- 如只阅读摘要，写 `reading_scope: abstract`，只能用于 exclude/hold；新增 include 必须为 `abstract_and_selected_sections` 或 `full_text`，均须列出 `sections_read`。只有实际全文阅读才能写 full_text。不得把 PDF 下载或摘要核验称为全文核验。
 - 三条中英文介绍分别说明创新、方法、结果与限制。不要把作者的设想写成已验证结果。
+
+### 新增 include 的结构化证据
+
+保留原有字段，新增以下必填字段（检查器只验证结构与来源格式，人工必须核对真实性和充分性）：
+
+- 顶层 `body_source_url`：对应同一 arXiv ID 的官方 `/html/` 或 `/pdf/` 链接，可带版本号；`body_source_sha256`：实际读取的原始 HTML/PDF 哈希；`sections_read`：实际阅读章节。
+- `admission_evidence` 对象的通用字段：`kind`、`primary_memory_contribution`、`closest_prior_work`、`difference_from_prior_work`、`body_evidence_quote`、`body_evidence_locator`、`limitations`。引文应为正文原文，定位须能回查；最接近工作不能只写“已有方法”。
+- empirical 额外字段：`memory_specific_comparison`、`strong_baseline`、`evaluation_setting`、`quantitative_result`、`evidence_adequacy_reason`。具体记录对照/干预、基线、数据和条件、数字、证据为何足以支撑该强度的结论。
+- theoretical 额外字段：`formal_claim`、`assumptions`、`proof_locator`、`lm_memory_mapping`。
+- systematic_review 额外字段：`search_protocol`、`coverage`、`synthesis`。此类型仅适用于 `memory_survey`；该 track 也不得改用 empirical/theoretical 逃避系统综述要求。
 
 ## 发布检查
 
-新增条目必须在 `screening/YYYY-MM-DD-review.json` 中附上人工筛选记录。历史记录结构可参考 [早期复核记录](screening/2026-09-30-review.json)，但新增记录必须使用 `policy_version: 2026-10-09` 并补齐本页要求的 `abstract`、`memory_focus_quote`、`memory_focus_reason`。保留历史记录原样，不应仅改版本号使旧结论通过新规则。
+新增条目必须在 `screening/YYYY-MM-DD-review.json` 中附上人工筛选记录。历史记录结构可参考 [早期复核记录](screening/2026-09-30-review.json)，但新增记录必须使用 `policy_version: 2026-12-07` 并补齐本页要求的 `abstract`、`memory_focus_quote`、`memory_focus_reason`。保留历史记录原样，不应仅改版本号使旧结论通过新规则。
 
 ```sh
 # 在仓库根目录运行；先 fetch 最新 main。
@@ -63,7 +89,7 @@ python3 scripts/update_paper_count.py
 git diff --check
 ```
 
-检查器验证标题/摘要中的记忆词、原文片段归属、必填主题依据、新增 arXiv ID、两种语言一致性、直接相关结论、流程记忆额外说明与历史排除记录。它**不代替人工语义判断**，也不自动把关键词匹配变成通过。此前 `exclude`/`hold` 的条目不能直接重新加入：必须附 `reassessment`，指向原记录的 `source_sha256`，提供新的来源/正文证据哈希及重新判断理由。保留原筛选记录，不能删除旧结论来绕过检查。
+检查器验证标题/摘要中的记忆词、原文片段归属、正文阅读及来源、分类证据字段、新增 arXiv ID、两种语言一致性、直接相关结论、流程记忆额外说明与历史排除记录。它**不代替人工语义判断**，也不自动把关键词匹配变成通过。此前 `exclude`/`hold` 的条目不能直接重新加入：必须附 `reassessment`，指向原记录的 `source_sha256`，提供新的来源/正文证据哈希及重新判断理由。保留原筛选记录，不能删除旧结论来绕过检查。
 
 日期覆盖、分页、下载、去重、表格渲染与发布核验仍须完成；筛选规则收紧不代表可以缩短检索窗口。历史条目按批次复核，本次不声称已重审全库。
 
@@ -76,5 +102,9 @@ Passing this lexical gate is necessary but insufficient: the title or abstract m
 Within this entry scope, include papers whose central research question concerns (1) memory of language-model or multimodal-language-model agents, (2) storage, retention, addressing, recall, interference or forgetting inside language models, or (3) evaluations, security or surveys specifically about those mechanisms. Keywords never suffice as an inclusion reason.
 
 Procedural skills qualify only as persistent memory formed from execution experience, with documented content, later reuse and a validation/maintenance lifecycle. Generic prompt optimization, static skill packages, routing statistics, policy training, pure vision/low-level robotics and hardware-only cache efficiency do not qualify. Embodied or multimodal work can qualify when high-level language-agent memory is central. Adjacent work is not admitted on speculative transfer value.
+
+New admissions must additionally show a distinct contribution to memory itself relative to the closest prior work, sufficient memory-specific evidence, and verified body reading. Application integration, repackaging, whole-system gains without memory attribution, isolated demonstrations and promotional claims do not suffice. Do not use quotas, prestige or positive results as substitutes for evidence.
+
+Abstract-only review cannot admit a paper. Read the relevant methods, evidence and limitations (definitions/proofs for theory; search and synthesis methods for reviews), retain an official same-ID body URL and SHA-256, and record a verbatim body quote with section/table/figure/theorem/page locator. Use the structured `admission_evidence` fields above. Empirical claims need memory-specific controls/interventions, a suitable strong baseline, concrete settings/results and evidence adequate to the claim. Theory needs formal claims, assumptions, proofs and a direct LM-memory mapping. Surveys must be systematic and offer evidence synthesis beyond a list; position papers, white papers and conceptual manifestos are excluded from automatic admission. Unknown but resolvable evidence stays on hold; clearly insufficient contributions/evaluations are excluded. Historical decisions remain historical, not silently upgraded to the new policy.
 
 Record concrete evidence for the model/agent, stored content, memory operations, central contribution and evaluation or argument. Use `include`, `exclude`, or `hold`; unresolved candidates stay outside the README. Report the actual reading depth. Run the publication gate above, preserve prior exclusion records, and require new evidence for reassessment. The gate checks evidence records and prevents silent reintroduction; it does not automate scientific judgment.

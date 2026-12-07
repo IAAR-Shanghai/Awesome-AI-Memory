@@ -6,10 +6,19 @@ from pathlib import Path
 import re
 import subprocess
 
-POLICY_VERSION = '2026-10-09'
+POLICY_VERSION = '2026-12-07'
 MEMORY_SIGNAL = re.compile(r'\b(?:memory|memories)\b', re.I)
 TRACKS = {'agent_memory', 'llm_memory', 'procedural_memory', 'memory_evaluation',
           'memory_security', 'memory_survey'}
+ADMISSION_COMMON = ('primary_memory_contribution', 'closest_prior_work',
+                    'difference_from_prior_work', 'body_evidence_quote',
+                    'body_evidence_locator', 'limitations')
+ADMISSION_FIELDS = {
+    'empirical': ('memory_specific_comparison', 'strong_baseline',
+                  'evaluation_setting', 'quantitative_result', 'evidence_adequacy_reason'),
+    'theoretical': ('formal_claim', 'assumptions', 'proof_locator', 'lm_memory_mapping'),
+    'systematic_review': ('search_protocol', 'coverage', 'synthesis'),
+}
 ID = r'(?:\d{4}\.\d{4,5}|[a-z][a-z.\-]+/\d{7})'
 HASH = re.compile(r'[0-9a-f]{64}')
 
@@ -74,10 +83,29 @@ def validate(selected, reviews, history):
             errors.append(f'{ident}: invalid source SHA-256')
         if r.get('source_url') != 'https://arxiv.org/abs/' + ident:
             errors.append(f'{ident}: requires canonical official abstract URL')
-        if r.get('reading_scope') not in {'abstract', 'abstract_and_selected_sections', 'full_text'}:
-            errors.append(f'{ident}: invalid reading scope')
-        if r.get('reading_scope') == 'abstract_and_selected_sections' and not nonempty(r, 'sections_read'):
+        if r.get('reading_scope') not in {'abstract_and_selected_sections', 'full_text'}:
+            errors.append(f'{ident}: include requires verified body reading; abstract-only is insufficient')
+        if not nonempty(r, 'sections_read'):
             errors.append(f'{ident}: missing sections_read')
+        body_url = r.get('body_source_url', '')
+        if not isinstance(body_url, str) or not re.fullmatch(
+                rf'https://arxiv\.org/(?:html/{re.escape(ident)}(?:v\d+)?|'
+                rf'pdf/{re.escape(ident)}(?:v\d+)?(?:\.pdf)?)', body_url):
+            errors.append(f'{ident}: requires same-ID official HTML/PDF body URL')
+        if not HASH.fullmatch(str(r.get('body_source_sha256', ''))):
+            errors.append(f'{ident}: invalid body source SHA-256')
+        admission = r.get('admission_evidence')
+        if not isinstance(admission, dict):
+            admission = {}
+        kind = admission.get('kind')
+        if not isinstance(kind, str) or kind not in ADMISSION_FIELDS:
+            errors.append(f'{ident}: unsupported admission evidence kind')
+            kind = None
+        for field in ADMISSION_COMMON + ADMISSION_FIELDS.get(kind, ()):
+            if not nonempty(admission, field):
+                errors.append(f'{ident}: missing admission_evidence.{field}')
+        if (r.get('track') == 'memory_survey') != (kind == 'systematic_review'):
+            errors.append(f'{ident}: memory_survey requires systematic_review evidence and vice versa')
         if r.get('track') == 'procedural_memory' and not nonempty(r, 'experience_lifecycle'):
             errors.append(f'{ident}: missing experience_lifecycle')
         blocked = [h for h in history if normalize_id(h['id']) == ident
