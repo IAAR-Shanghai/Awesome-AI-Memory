@@ -11,7 +11,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 ![](https://img.shields.io/badge/PRs-Welcome-red)
-[![Papers](https://img.shields.io/badge/Papers-1677-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
+[![Papers](https://img.shields.io/badge/Papers-1802-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
 [![Open Source Projects](https://img.shields.io/badge/Open%20Source%20Projects-111-green.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/projects)
 
 
@@ -95,6 +95,7 @@ To systematically organize the diverse research and practical resources in the f
 --- -->
 
 ## 🔔 近期热点研究与新闻
++ 2026-12-07 - 🎉 更新 125 篇论文，其中综述 2 篇，方法类与框架类论文 101 篇，数据集和评估基准类论文 12 篇，模型和系统类论文 10 篇
 + 2026-12-01 - 🎉 更新 37 篇论文，其中方法类与框架类论文 27 篇，数据集和评估基准类论文 6 篇，模型和系统类论文 4 篇
 + 2026-11-28 - 🎉 更新 28 篇论文，其中方法类与框架类论文 20 篇，数据集和评估基准类论文 2 篇，模型和系统类论文 6 篇
 + 2026-11-24 - 🎉 更新 54 篇论文，其中综述 1 篇，方法类与框架类论文 38 篇，数据集和评估基准类论文 5 篇，模型和系统类论文 10 篇
@@ -249,6 +250,32 @@ To systematically organize the diverse research and practical resources in the f
       <td><strong>论文与摘要</strong></td>
       <td><strong>标签</strong></td>
       <td><strong>链接</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Governing model memory: the operationalisation of enforcement of the right to erasure under the GDPR</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05616"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 本文讨论语言模型记忆删除应如何被核验和治理。<br>
+        • 将删除视为包含责任、技术近似及机构执行的程序，分析输出抑制和训练数据影响消除的区别。<br>
+        • 作者主张仅抑制输出不足以证明删除；这是规范性分析，不是对具体模型的合规认证或实验结论。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Survey-blue" alt="Memory Survey"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41223"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Olympia 白皮书将智能体记忆视为决策基础，而非仅存储组件。<br>
+        • 围绕本体、知识图谱、共享意图及记忆管理整理十一项设计原则和参考概念。<br>
+        • 贡献为概念性框架与研究议程，没有实验证明这些原则必然提高系统性能。
+      </td>
     </tr>
     <tr>
       <td rowspan="2" style="width: 15%;">2026-11-20</td>
@@ -920,6 +947,1319 @@ To systematically organize the diverse research and practical resources in the f
       <td><strong>论文与摘要</strong></td>
       <td><strong>标签</strong></td>
       <td><strong>链接</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>EBM: Evolving Belief Memory for Continual Learning Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06712"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EBM 保留任务结束时尚未验证完的环境命题。<br>
+        • 提出命题并以交互证据验证，将状态和来源作为持久信念跨任务修订。<br>
+        • 三个后端上 Database 平均奖励领先，Poker 具竞争力；将信念交给无历史新求解器也有帮助，范围限于适配环境。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06745"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DualMem 将角色相关解释写入长期记忆，而非仅在回答时临时推断。<br>
+        • 事实和人格条件洞见建立链接，4B 构建模型经监督及强化学习训练；RoleMemo 分离训练与评测。<br>
+        • 优于 DeepSeek-V3.2 驱动的所测零样本记忆框架；比较涉及额外训练，不能归因于结构单一因素。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06747"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DrillMem 按决策需要逐层检查历史记忆。<br>
+        • 轻量检索器根据工作记忆中的未解问题，从摘要下钻到对象动作和完整视频，再一次性提供证据给规划器。<br>
+        • 五种子 RoboMemArena 中成功率提高 5.4–11.6 点，规划延迟显著下降；结论限于所测层级及基线。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>LLM-Guided Multi-Agent Evacuation Coordination via Episodic Memory and Cognitive Task Analysis</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06777"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该平台用情节记忆支持高层撤离决策迁移。<br>
+        • 指挥智能体读取拥堵和火势，为局部执行智能体提供路线，并以认知任务分析公开决策依据。<br>
+        • 150 智能体模拟城市场景中，火情改变后的撤离率从无记忆 74.2% 到最高 82.5%；并非真实应急部署证据。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Asynchronous Agentic Poisoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06851"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究揭示供应方可利用记忆演化延迟触发后门。<br>
+        • 模型在普通响应中植入标记，后续记忆维护保存并检索这些标记，形成无部署后攻击交互的触发链。<br>
+        • 实验有害率由低于 5% 升至约 90%，而演化任务表现变化较小；威胁依赖恶意供应模型及所测记忆流程。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06943"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DoubtMem 在幻觉进入记忆的操作环节提供监督。<br>
+        • 写入前核验候选来源，各类操作分别优化忠实性，不用下游问答奖励替代抽取正确性。<br>
+        • HaluMem 问答准确率 68.00%、幻觉率 11.83%；说明改善但未消除错误记忆。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>ReMind: Selective Memory Access for Streaming Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07124"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ReMind 避免不必要历史干扰当前感知。<br>
+        • 先判断近期观察是否足够，再检索并筛选情节帧，与描述及近期内容组成工作记忆。<br>
+        • Qwen3-VL-8B 上 ReMind-J 约快四倍且准确率相近；微调版 OVO 达 78.50%，训练条件不同。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07317"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EpiSelect 用情节记忆区分相邻或语义近似的视频片段。<br>
+        • 多轮处理候选片段，累积与问题相关的时间证据，再联合比较；步骤级奖励提供局部信用。<br>
+        • 三个长视频定位设置报告领先及跨候选生成器稳定收益；摘要未给出统一增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07398"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SkillRSI 把重复执行经验编译为一次形成、持续修订的流程记忆。<br>
+        • 将技能轨迹变成带槽位程序和经轨迹核验规则，再由新执行记录重编译，后续仅选择并填槽。<br>
+        • DeepSeek-V3.2 在四项任务套件的所测设置均优于对照且步数更少；跨模型复用不代表所有任务均能预编译。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07455"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • S-Code 将修复失败检查的成功经验转为可复用短记录。<br>
+        • 检查从失败转为通过后提取经验，经批准用于后续会话；共享技能需另两名评估者提供合格结果。<br>
+        • 两档预算成功率提高 10.6、12.0 点，每成功任务少 22%–23% 调用；异构公共任务的收益较小。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Rate, class, and the missing conserved quantity in language models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07486"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究区分局部误差率和长期记忆增长类别。<br>
+        • 以残差归一化、转移核和守恒标签理论分析，再用预注册跨窗口承诺实验检验。<br>
+        • 所测模型在十次窗口跳转后接近随机，单跳多靠复制重述；应守恒承诺仍是作者提出的假设。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07503"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CORE-MAS 优化部分集体记忆失效后的任务可恢复性。<br>
+        • 来源标注 AND/OR 图表示必要证据，按故障加权覆盖分配记录，并核验与定向补检遗漏内容。<br>
+        • 受控采购基准中比对照高约 12.9–28.8 点；收益随预算、权限和证据表示变化，不是无条件容错保证。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07511"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SpatialMem 修复三维重建中对象被合并或切碎的记忆错误。<br>
+        • 跨视图证据分离、合并对象，形成可复用记忆，以可训练读取层接入冻结 VLM。<br>
+        • ReVSI 七任务平均 65.3%；Qwen3-VL-8B 在 SQA3D/ScanQA 提高 5.4/2.3 点，使用每视频最多 300 帧。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07782"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • StreamEMG 持续维护高表达力多模态图记忆。<br>
+        • 层级节点保存属性与嵌套事件，MLLM 逐步更新外部图，并使用多轮强化学习和逐步奖励。<br>
+        • EMG-5K 含 5000 视频；2B 模型 EMG-score 为 23.6，对照零样本 27B 为 5.3，比较同时涉及任务训练差异。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07857"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究发现即使无人攻击，经验复用也会跨授权情境扩大信息披露。<br>
+        • 将每个经验绑定来源政策键，派生记忆继承权限交集，检索前强制过滤。<br>
+        • 六个模型中披露增至 1.7–3.2 倍；限制后 3672 项未学习情境与初始行为一致，但原始任务完成率损失 2–8 点。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07981"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PIVOT 在同一流中处理涉及过去、现在和未来的问题。<br>
+        • 增量维护有界记忆，规划器控制检索、分析和反思，决定立即回答还是等待证据；Ref2Stream 转换离线评测。<br>
+        • 提供 LVBench-Ref2Stream 与自适应流程；摘要未给出统一准确率或延迟增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04824"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Causal Claim-to-Trust Graph 区分一次失败为何发生以及是否仍有影响。<br>
+        • 记忆记录原因、持续性、范围和解决状态，200 个基础任务形成 800 个配对反事实情节。<br>
+        • 真实原因驱动更新将校准误差从 0.068 降至 0.024；LLM 推断原因只恢复部分收益，任务成功率几乎不变。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04847"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究将持久记忆投毒作为系统控制边界问题。<br>
+        • 2100 次试验比较三种系统架构和三个模型家族，消融提示防御、权限门、写入过滤及来源跟踪。<br>
+        • 自主配置投毒成功率从 94% 降至 11% 的防御结果依赖组合架构控制，不能归因于单一提示或适用于全部部署。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04928"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MURL 学习循环视觉记忆更新，替代固定启发式。<br>
+        • 轻量选择器评分历史与新观察，历史门融合旧重要性；冻结骨干提供视频描述反馈用于强化学习。<br>
+        • Qwen3.5-4B/9B 在三项流式协议报告有效性；摘要未给出统一增益或长时部署保证。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Agent Memory Scaling Laws for Verified Trainium Kernel Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04978"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究测量智能体记忆规模对经验证代码搜索成本的影响。<br>
+        • 在 Trainium 内核生成中固定验收检查，改变课程数量和组成，并以未完成目标程序似然预测经验价值。<br>
+        • 精选课程输出 token 加速约 2.9 倍，含预填充最低成本少 52%；幂律只在测量范围内成立。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05065"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EDGAR 用经验记忆指导错误后的恢复范围。<br>
+        • 验证器参考旧情节，依赖图定位可修改步骤，账本保留事实；控制器按预算选择继续、回滚或重启。<br>
+        • 六项匹配预算评测平均成功率最高，记忆和控制器可跨后端迁移；摘要无统一绝对增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05148"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CARE-VLA 研究如何避免不相关执行记忆干扰局部规划。<br>
+        • 只读情节库关联先前情境、结果及前后画面，按情境兼容性和视觉相关性筛选，并控制证据多样性。<br>
+        • LIBERO-Pro、RoboTwin C2R 成功率 80.3%、61.6%；这是固定经验库的读取研究，不证明在线维护技能生命周期。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06375"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Nomi-Mem 让关联组织与精细证据读取相互校准。<br>
+        • 稀疏吸引子索引主题区域，稠密表征巩固候选块，通过双向激活和校准形成记忆。<br>
+        • 三项评测 R@5 均为所比方法最高，GPT-4.1-mini 平均问答领先；收益仍依赖检索器及任务。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05197"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CoPlan 用自适应空间记忆协调多轮设计要求。<br>
+        • 保留兼容旧要求，记录待澄清冲突，并将验证支持的经验巩固为条件教训，连接几何检查和局部反馈。<br>
+        • RPLAN、CubiCasa5K 及 IFCD 评测支持编辑满足度和保留改善；摘要未给出统一数值。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Robots Should Not Start Over</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05284"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SnowBall 让新任务继承以往执行经验。<br>
+        • 记忆智能体抽取带条件和证据的案例，VLM 结合当前测量适配动作，新反馈再修订经验。<br>
+        • RoboDojo 平均成功率 56.50%；固定经验库使留出设置由 27.3% 到 35.5%，跨任务与形态证据仍依赖具体实验。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05422"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GAPMem 在激活偏好前先检查来源和适用范围。<br>
+        • 显式与推断偏好分开形成，图关系记录情境、排除、冲突和更新，再过滤和排序。<br>
+        • 三个 CUPID 案例中情境检索 F1 为 0.8235；样本小、模型评判且复现记录不完整，不能独立证明图约束有效。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>REMAIN: Remembering Past the Context in Streaming Egocentric Video</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05562"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • REMAIN 以免描述长期记忆补充局部视频窗口。<br>
+        • 语音和帧索引持续写入，问题到来时才将相关片段与当前窗口一起交给模型。<br>
+        • 窗口外证据的 TeleEgo 准确率提高 9.1 点，EgoLifeQA 提高 7.2 点；写入节约以各方法共享语音转录为前提。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05638"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BindGram 研究三个冻结接口能否读写同一世界记忆。<br>
+        • 对齐潜在编码，直接测量跨接口写入和读取，并推导容量干扰下界及误差传递界。<br>
+        • 受控合成域一致性达 0.94，无约束共享库为 0.43；理论依赖编码预算与对齐假设。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05645"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • E2Mem 以语义边界替代孤立句子或固定长度记忆块。<br>
+        • 在完整语义片段内推理选择构建方式，再以强化学习改进记忆精炼。<br>
+        • LongMemEval 上压缩约 2.7 倍，报告相对不同基线的 4.1%–47.0% 增益；不同对照的增益不可合并解释。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05939"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ESTA-Mem 将混杂的多智能体历史编译成可审计任务记忆。<br>
+        • 类型化关系连接候选答案、视觉观察和核验记录，记忆智能体提议更新，各角色读取专属视图。<br>
+        • 五项高分辨率评测中，V-star 和 TreeBench 分别提高 2.6、4.2 点；改善来自所测记忆组织设置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06169"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • FastLVU 将视频历史编码为可复用参数记忆。<br>
+        • 循环超网络更新局部和全局状态，问题解码器生成片段 LoRA，以纯文本问题排序后读取 64 个原始帧。<br>
+        • 4B 配置 LVBench 为 56.9%；五视频、76 问题的摊销延迟快 10.3 倍，速度证据规模较小。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Learning to Learn Experiential Knowledge</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06319"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • NoteTaker 直接学习哪些经验值得留给后续任务。<br>
+        • 每项任务后重写持久笔记，先监督训练再以可受影响的后续任务奖励分配更新信用。<br>
+        • 40 任务流中 9B 求解器平均留出成功率从 33.6 到 53.8；迁移多数有效，但不是所有评测均改善。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Think Outside the Box: Automating Inter-App Functionality Testing via Memory Implanting and Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03477"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • InterDroid 将跨应用交互情节植入语言模型记忆。<br>
+        • 全局记忆以对话形式呈现旧路径，局部记忆跟踪状态，视觉文本联合检索并监控偏差。<br>
+        • 63 个应用的 100 项功能中覆盖和匹配均改善，发现 43 个新崩溃；相对增幅取决于特定测试基线。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03534"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • LongContextVLA 训练语言模型显式解释过去事件后再决定行动。<br>
+        • 缓存既往视觉计算，用时间戳推理监督连接历史与文本下一步，并平行解码推理和动作。<br>
+        • 两项真实记忆任务平均 74.4%，最强对照 44.4%；百万 token 延迟为独立 H100 测试，不能直接当作真实任务规模。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03541"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Schema-Mem 将个人对话知识组织为持续演化的事实单元。<br>
+        • 逐轮抽取事实，混合检索关联旧单元，经 LLM 核验解决冲突和补充细节，再多源检索回答。<br>
+        • LoCoMo 和 LongMemEval 实验支持维护与响应改善；摘要未给出统一量化收益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>DUNE: Keeping Derived Memories Consistent with Changing Facts</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03740"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DUNE 更新事实时也维护依赖它的结论、答案和计划。<br>
+        • 证据节点与依赖边组成图，源变更沿图传播；DRM-bench 含 3200 个双会话场景。<br>
+        • 源更新准确率 84.8%、派生更新 73.6%，为所比最高；仍有未正确修订的依赖记忆。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03803"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • STEM 面向稀疏、异步观察中的长期状态演化。<br>
+        • 不确定性触发记忆访问，以时空锚点、物理门控和回溯整合区分真实变化与观察伪变化。<br>
+        • HASTE 覆盖遥感和纵向医学图像，五个后端改善多项依据性指标；摘要没有统一增益，亦非临床有效性证据。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Unwrite: Deleting Records from Linear Attention Memory without Replay</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04321"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Unwrite 从混合循环记忆中删除记录及其后续影响。<br>
+        • 读取时并行维护跳过目标记录的状态，以低秩差分跟随后续 token；删除时一次加法恢复对应状态。<br>
+        • 纯循环模型全秩时等价回放，三模型回答与回放匹配；1.3B GDN 删除约 1.4 毫秒，额外工作转移到读取期。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Architectural Limits on Working Memory Make LLMs More Human-Like</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04579"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究因果检验语言模型工作记忆容量与人类差异。<br>
+        • 降低隐层维度限制存储，剪除注意力头限制处理，并与控制干预及新收集人类数据比较。<br>
+        • 剪头使句子理解准确率更接近人类，但所有干预均未显著改善阅读时间预测；准确率相似不等于认知机制相同。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>When the Trace Is the Memory: Revising Stale Visual Reasoning Without Forgetting</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00772"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ReX 修复视觉证据变化后仍残留在文本记忆中的过期推理。<br>
+        • 重新推导受更新影响的画面内容，以总效应似然对比定位下游受污染 token，再迭代删除。<br>
+        • 八种 4B–38B VLM 的两项设置中，相对直接效应方案配对准确率提高 12.2、17.2 点；结果限于所测更新任务。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>PheromoneLM: Causal Ridge Memory and Higher-Order Binding for Fixed-State Language Modeling</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00773"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PheromoneLM 研究固定状态语言记忆中的键干扰和顺序绑定。<br>
+        • 在线岭更新削弱频繁键方向，并以高阶向量绑定保存有序二元、三元关系；模型约 8956 万参数，流状态 3.11 MiB。<br>
+        • 课程训练后中英文 1k 通行码探针为 30/30；2k 英文仅 1/3，证据仍局限于小规模探针。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Right Fact, Wrong Person: Tracing Shared-Source Retrieval Across Model Scales and Architectures</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01038"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究揭示事实仍在本地记忆中却被错误指针绕开的干扰。<br>
+        • 追踪早期共享来源指针和后期读出头，以阻断或三维查询转向进行因果干预，并跨编辑方法验证。<br>
+        • 十个 4B–32B 模型中九个出现事实外溢，局部原值保留 97.8%；修复最高 100% 属于所测配对和干预。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>TouchMem: Improving Embodied Coding Agents with Tactile Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01109"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • TouchMem 将触觉经验变为高层编码智能体可复用记忆。<br>
+        • 物理特征支持代码生成，在上下文预算内压缩接触记录及技能，检索后用在线传感反馈核验。<br>
+        • 八任务 TouchMem-Bench 表征和记忆评测平均成功率 86.3%、77.5%，两项真实任务也改善；范围仍有限。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Human-like recursion difficulty without human-like memory constraints</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01176"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究检验深层递归困难是否必须由工作记忆限制解释。<br>
+        • 在人类与 LM 比较中测试逐步补全和解析，再用少量数据直接训练嵌套结构。<br>
+        • LM 在较弱记忆限制下仍出现类似错误，而小 GPT-2 可经训练超过人类；支持统计暴露解释，但不等于排除所有记忆作用。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01187"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CoReMem 在固定预算内兼顾探索覆盖与局部几何细节。<br>
+        • 融合跨视图 RGB-D，按覆盖度分配粗细节点，对象归属和类型化交互编码形成紧凑记忆供策略读取。<br>
+        • R2R-CE、RxR-CE 未见验证集 SR/SPL 为 63.8/57.6、61.8/53.5；结果限于所测导航环境。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01258"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MOV-Evol 维护从自身执行经验形成的流程记忆。<br>
+        • 成熟化组合任务记录，编排主辅规则；离线估值追踪每个版本的复用质量与伤害，并折扣重复支持。<br>
+        • 134 项未见 ALFWorld 中 Qwen3.8 完成 123 项、无记忆 101 项；仅该比较经多重校正显著，其他消融仍不确定。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01380"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • OnQue 分开持久场景记忆和查询专属语义结构。<br>
+        • 语言节点、关系和复核智能体从地图渲染视图构建所需对象图，完成后释放图，保留增量几何与外观。<br>
+        • 四项定位评测领先且存储更低；查询在完整观察后固定地图上执行，不是实时流式问答证明。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01396"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该框架阻止视觉地点检索中的重复和混淆证据污染推理。<br>
+        • 时空图扩展分开地点定位与意图遍历，冲突门核验局部相关性，再以 LoRA 对齐可靠记忆读取。<br>
+        • 30113 地点评测中最高准确率 73.75%，十七检索器均改善；结论依赖盲筛选数据和腐蚀协议。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01465"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Memoria 将跨样本视频修复经验巩固为条件记忆规则。<br>
+        • 对齐前后修复的时间证据，仅反复同向支持的经验可升级，冲突暂缓；新失败只调用条件匹配规则。<br>
+        • T2V/I2V 相对提示增强基线最高提高 16.8%/26.0%；复合改写和随机生成使单条规则效果不能当作因果证明。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01586"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PRISM 用独立语言记忆模型压缩持续游戏历史。<br>
+        • ReMe-Former 根据指令解释观察与动作，以双时间尺度门控更新；历史问答监督保留事件和进度。<br>
+        • MCU All、MineDojo 成功率 59.0%、44.5%，并报告域外改善；泛化仍限于所测游戏。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01614"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Bayesian Graphical Memory 将历史记录变成可更新概率记忆。<br>
+        • 抽象任务变量和离散状态，推断后验，以熵及期望信息增益选择缺失证据，再把不确定性传给 LLM。<br>
+        • 六个 LLM 上预测、检索效率和持续更新均报告改善；摘要没有统一效应量。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Emotion-Disentangled Memory Management Framework for LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01725"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EMMA 分开保存情绪和事件事实，减少巩固过程的情感稀释。<br>
+        • 双路编码保持情绪极性和强度，高频池持续更新、低频库归档，双阶段检索联合访问。<br>
+        • EvoEmo、HLME 上情绪召回、个性化及一致性报告超过 10% 增益；摘要未统一各指标的绝对量纲。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Opinion-Target Memory: Connecting Opinions Across Long-Term Personal Experiences</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01733"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Opinion-Target Memory 连接不同事件中针对同一对象的意见。<br>
+        • 固定中立目标描述关联独立立场单元及来源，增量写者整合，控制器选择完整原记录供回答。<br>
+        • 1187 个 CloneMem Plus 问题中覆盖提高 7.72 点、选择准确率提高 4.87 点；评测基于十段合成历史。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01798"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GenViC 学习何时将生成结果提交到可信记忆。<br>
+        • Qwen3-VL 导演读取镜头要求、记忆和核验反馈，选择生成、修复或接受；恢复已验证前缀进行同起点策略优化。<br>
+        • 所比方法中需求遵从和人工偏好领先；完整系统还包含核验器，结果不能归因于单一记忆动作。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01942"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • KuaFu-Credit 将记忆写入收益与惩罚分开归因到各轮。<br>
+        • 以当前输入重新评价旧对象，差分排除继承分数；课程惩罚避免空记忆退化，并细化到对象跨度。<br>
+        • 增量评测比 SFT 高 1.8 点，课程版高 3.0 点；收益随难度和轨迹长度变化。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>When to End, Which to Invoke Next: Transition-Aware Tokenized Procedural Memory for LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01955"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • TapMem 显式建模连续流程记忆召回中的交接。<br>
+        • 结束信号标出程序完成，条件路由适配器仅在边界修正候选记忆 token 的概率。<br>
+        • 多种流程召回设置报告改善；摘要没有统一数值，未证明任意长程序链均可靠。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01976"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • D-ACR 在查询时决定记忆片段边界。<br>
+        • KadaneDial 将最大子数组搜索用于连贯对话，按问题寻找相关上下文，而非依赖固定离线切块。<br>
+        • 四项记忆基准、四种 LLM 上命中与召回领先，同时读更少轮次；结果限定于对话检索。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.02741"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CogArch 发现召回旧问题可能损害自训练语言团队。<br>
+        • 21 个预注册运行逐项移除角色、协调器和情节记忆，比较八项基准及多调用系统。<br>
+        • 协调器有助选择答案，但记忆降低相似问题的准确率；负效应针对原始问题召回，不能泛化为所有记忆无效。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.02857"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SnapRecall 保存可选择读取的多个紧凑历史状态。<br>
+        • 近期内容用局部注意力，淘汰 token 累积到有界快照库，新 token 选择读取后由门控融合。<br>
+        • OVO 等四项评测达到领先或可比表现，峰值存储随流长保持固定；摘要无统一准确率增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Remembering What Matters: Balanced Memory for Ultra-Long Streaming Videos</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.02863"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • StreamBalance 针对旧证据被近期或主导事件挤出的偏差。<br>
+        • 容量约束最优传输均衡写入槽位，各槽学习不同衰减速度，兼顾冗余合并与稀有事件保持。<br>
+        • OVO 总体提高 12.4 点，最长 44 小时评测中较稳定；超长泛化仍只由报告的基准支持。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>H-Mem+: Source-Augmented Hierarchical Memory for Budgeted Evidence Matching</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40299"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • HMem+ 将层级情节记忆连接回原始证据窗口。<br>
+        • 交叉编码器组织有预算的链接证据包，并区分候选保留损失和排序损失。<br>
+        • LoCoMo 非对抗问题 F1 为 0.5995；报告的大幅 API 节约来自小规模回顾性比较，不含构建和本地计算成本。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40323"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SQE 检验扩展查询能否改善执行经验记忆检索。<br>
+        • 低置信度时生成假想轨迹和改写，合并稠密检索排名，并比较等预算随机触发。<br>
+        • 八个记忆库、4000 查询的 Recall@5 为 69.4%；0.9 点增益经多重校正未显著，首位召回反而下降。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40451"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • StateStream 用共享状态记忆连接历史请求、计划和视频执行。<br>
+        • Qwen3-VL-8B 解释记忆依赖提示，选择实体参考；只有生成帧核验成功才提交更新。<br>
+        • 配对历史和组件消融支持状态保持改善，且可接入第二个冻结生成器；结论限于自回归生成设置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40585"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DCM 针对环境静默变化造成的陈旧记忆。<br>
+        • 为旧结论保存可现场核验的前提证书，检测失效后以差异证据和锚定动作回放修复。<br>
+        • StaleWorld 的 700 项覆盖任务中，漂移后成功率由检索方案 0.184 提高至 Core 0.706；结果依赖可核验前提及该基准。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40596"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究发现更多精确存储未必带来更好的语义线索使用。<br>
+        • 以有限状态的提示召回任务比较精确匹配、压缩压力及微调，分析循环模型与 Transformer 的不同策略。<br>
+        • RWKV7 在 256 条人物简介上由 8% 提高至 97%；这是合成召回任务，不能等同一般推理提升。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40597"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GeoRecall 将持续几何记忆与按问题回读证据结合。<br>
+        • 因果更新多层几何状态，预留问题无关证据，再以来源绑定 token 和几何读取器回答，避免重编码旧帧。<br>
+        • 在四项评测中 Stream3D 领先、其他任务具竞争力；摘要未报告统一增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Above the Critical Load: Maximizing Factual Recall in a Saturated Linear Associative Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00075"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该理论研究分析超过临界负载后事实关联记忆的召回上限。<br>
+        • 在秩受限的线性共享词表模型中比较均匀写入、预先选择和按未来查询价值排序的存储。<br>
+        • 负载比 s 大于一时完美召回比例上界为 1/s；这是简化模型的容量结论，并非大规模语言模型实测。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40860"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GistPilot 在检索前内化紧凑用户记忆。<br>
+        • 历史重建和蒸馏学习固定潜在 KV 前缀，策略选择直接回答或不同粒度的查询，并以反事实角色优势优化。<br>
+        • 在 LongMemEval 和 PersonaBench 报告领先判断分数；摘要未提供统一增益，依赖所测阅读和检索设置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40954"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Vernier 避免离线生成式记忆重写损失，直接从原文选择回答证据。<br>
+        • 单次双向选择器联合考虑所有候选轮次，按预算去除过期和重复内容。<br>
+        • 四项评测、五个阅读器中，LongMemEval-S 比记忆构建方法至少高 7.7 点；对重排器还可减少约 50%–57% token，收益依配置而异。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00084"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DramaFlow 以分层生产记忆协调角色、服装、道具和镜头连续性。<br>
+        • 短期状态按镜头记录实际生成结果；幕间巩固经核验的持久变化，导演在生成前检查转移风险。<br>
+        • 十幕盲评为 100% Good、40% Perfect，另有百幕累积消融；小规模制作评价不证明普遍生产可靠性。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>PRISM: A Personalized Dual-Memory Self-Evolving Framework</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41123"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PRISM 同时演化用户记忆和智能体自身策略记忆。<br>
+        • 由交互轨迹及反馈维护双记忆结构，持续调整检索和响应策略。<br>
+        • 在 MemPAL 与 KnowMeBench 报告召回和个性化改善；摘要没有统一增益，不能推及所有长期交互。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>WorldCompiler: Learn What the View Shows, Execute How the World Changes</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41237"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • WorldCompiler 将感知输出与持久状态演化分开。<br>
+        • VLM 预测类型化更新，编译器按计数、永久事实和暂态事件等时间规则维护记忆。<br>
+        • StreamingBench、OVO 和 OST 分别报告 87.01、70.09、60.29；OVO 历史任务提高约 16–17 点，限于所测协议。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41246"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Heed 研究动作策略是否真正遵从语言便笺记忆。<br>
+        • 比较任务切换服从性，加入当前指令奖励和不同长度便笺训练，分析完整 VLM 与动作头之间的脱节。<br>
+        • 长便笺可显著降低成功率，变长便笺训练配置达 88/100；结果仍为初步实验，完整系统主张尚未验证。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>WMem: Learning to Remember by Modeling Memory Dynamics with World Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41270"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • WMem 学习预测记忆更新的后果。<br>
+        • 共享参数世界模型判断单元应保留、修订或缺席，以准确率加权反馈训练，并检查无依据修订、遗漏及上下文损失。<br>
+        • 在 PersonaMem、PrefEval 和 PersonaBench 报告改善；摘要未提供统一数值增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Knowing is not using: controlling reactivity in a repeated trust game</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41293"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究区分语言模型内部知道伙伴改变与实际采取新行为。<br>
+        • 在信任博弈中解码内部信念，并用有界记忆对数几率模型分析不同环境波动率下的行为滞后。<br>
+        • 25 个智能体、五档变化率显示可调记忆时间尺度，而表征保真度变化较小；证据来自受控博弈。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41382"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CRT 对共享记忆冲突进行证据约束的仲裁。<br>
+        • 确定性中间件核查来源、锁定振荡路径，并按历史可信度、领域和时效选择；证据不足时保留分歧。<br>
+        • QACC 和 MSM 覆盖错误分别减少 67.8%、45.3%，代价是较低覆盖率；选择性准确率显著性并非所有数据集都成立。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>HeadMem: Turning an LLM&#39;s Retrieval Heads into a Compact Memory for Later Question</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41395"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • HeadMem 将语言模型检索头转为轻量历史记忆索引。<br>
+        • 一次识别检索头，存储压缩键；问题阶段定位来源并重新读取，无需额外编码器或每问重跑完整上下文。<br>
+        • Llama3.1-8B 键存储比 KV 小 290 倍；结合所测缓存方案可保持超过 90% 全上下文分数，结论依赖评测配置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Programmatic Multimodal Memory: Learning to Read Long Videos with Code</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41408"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PMM 保留无损时间索引，将长视频证据选择推迟到读取时。<br>
+        • 多尺度描述和转录连接原始视频，持久代码环境支持过滤、子模型批处理和帧核验，并训练 9B 读取策略。<br>
+        • 五项记忆视频评测中优于所比开放基线，自身零样本基线提高 12.1 点；效果限定于报告的模型配置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41444"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MemoDroid 从交互经验构建情节、反思和策略三层记忆。<br>
+        • 检测无响应、重复及崩溃，合并相似功能轨迹，跨应用提炼策略并按当前界面动态检索；记忆池随测试轮次演化。<br>
+        • 五个基线上活动覆盖提高 79%–96%，200 个应用发现 49 个新缺陷；相对增益依赖基线及所测应用。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00098"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EvoMA 将长视频中的不变身份与随事件变化的状态分开记忆。<br>
+        • 智能体循环观察、判断、执行和核验，以添加、更新、无操作及检索维护文本和视觉记录，并学习读写策略。<br>
+        • 报告一致性和状态对齐改善；摘要没有统一数值，不能视为任意长视频的稳定性保证。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41695"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Dynamics-Claw 将对象持久身份与时变空间状态、事件证据分开保存。<br>
+        • 冻结 VLM 在观察循环中更新四维图，问答时通过类型化算子检索、计算和核验关系。<br>
+        • 在 UCS、OVO-S 和 Beyond3D 报告总体领先，消融支持图访问和事件建模；摘要未给出统一增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41697"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • WB-RSI 从部署中的成功、恢复和失败形成跨轮次经验记忆。<br>
+        • 按片段记录上下文、命令和实测结果，重复成功巩固为带适用及终止条件的技能；新布局继续核验和更新。<br>
+        • 60 项匹配任务中，无情节记忆完成 20 项，正负经验加直接核验派发完成 51 项；真实五任务平均 90%，范围仍有限。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41777"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CoverFold 与 TEC 将历史视频压缩视为证据整合问题。<br>
+        • 保留变化及多样性代表，将丢弃特征和时间证据汇入保留项；TEC 借助冻结语言模型的时间戳注意力。<br>
+        • 12.5% 保留率时 Charades-STA mIoU 比 NovaCov 高 9.03 点，达到未剪枝成绩的 94.7%；存在额外逐步延迟。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>AuditMap: Self-Auditing Spatial Video Agents with Persistent Map</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00260"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • AuditMap 针对错误工具参数污染空间记忆后的持续误推理。<br>
+        • 核查视觉依据，失败时重新观察；用新证据修复旧工具响应并重新生成后续推理，同时保留观测。<br>
+        • Qwen3.8-27B 在 VSI-debiased 达 68.1%，比直接回答高 14.4 点；训练后系统成绩不能单独归因于记忆修复。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Cyber Threat Classification Under Non-Stationary Environments: An Adapt In-Context Learning (Adapt-ICL) Approach</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00300"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Adapt-ICL 通过持续演化的记忆支持非平稳网络威胁分类。<br>
+        • 时间全局记忆更新与记忆条件混合检索协同，为冻结模型选择当前适用的经验。<br>
+        • 在 EMBER2024 的六个模型上准确率均提高、五个模型 Macro-F1 提高；摘要未提供统一增益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Textual Scene Mapper: Continual Scene Change Identification Under Image Disposal</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39220"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Textual Scene Mapper 研究丢弃原图后如何维护可查询场景记忆。<br>
+        • 以定性关系代替精细坐标字符串，结合结构化及自由文本、变化池和遮挡门控，避免暂时不可见被误写为消失。<br>
+        • 十组 Isaac Sim 概念验证中，召回由 9/10 到 10/10，误报由 255 降至 71；尚非完整长期部署验证。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39242"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BiFocal 将局部阅读记录和全局记忆核验分工。<br>
+        • 读者写时间便笺，全局写者维护身份及来源；编排器引用前回看原始帧，以角色化奖励训练策略。<br>
+        • 四项测试、三档预算的十二组比较提高 1.2–9.1 点，调用减少 14%–20%；结果对照为相同记忆结构的固定策略。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39306"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • RecurNav 将路线状态与条件失败经验结合。<br>
+        • 维护视觉几何进度，从失败轨迹提取案例和教训，依据同源观察核验后用于重试。<br>
+        • GPT6.1 Sol 在两个百例子集达 76% 和 67%，比 MIP 少用约 37% token；重试累积收益不是单次成功率。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>EvoPath: An LLM-Agent Flow for False-Path Identification in Transistor-Level SRAM Timing Sign-Off</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39308"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EvoPath 将经核验的电路分析经验用于新设计。<br>
+        • 按结构家族保存路径、刺激和结果，跨 SRAM 检索；所有新候选仍经过差分仿真、SAT 及 SPICE 核验。<br>
+        • 十二个设计用于经验积累与复用测试；记忆加速搜索而不决定路径真假，结论受验证模型限制。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Preview-Guided Memory: Learning to Reread for Long-Context Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39321"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PGM 利用未来片段预览指导当前记忆写入。<br>
+        • 先生成与问题无关的分块预览，再学习选择和按序阅读；固定阅读器，结合证据监督及强化学习训练选择器。<br>
+        • 7B 配置在 HQA 和 LongBench v2 报告领先并减少读取 token；两遍流程仍有预览成本。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39323"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SCROLL 将流式写入与按需证据探索分开。<br>
+        • 持续建立非生成式视觉索引，问题阶段循环评估、搜索和保留证据。<br>
+        • Qwen3-VL-8B 在 OVO 达 74%，比 Recent8 高 6.94 点；报告 A5000 上每秒一帧输入的写入耗时约 0.25 秒。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>EmbodiedBrain: 3D Visual Harness for Embodied Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39655"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EmbodiedBrain 让 VLM 主动管理可视化记忆，而非被动读取固定历史。<br>
+        • 模型选择保存或删除证据并修订进度；跨目标保留场景记录，任务局部工作集重置。<br>
+        • 导航、具身问答及 GOAT 实验中，移除不同记忆组件均导致退化；完整系统收益还包含动作接口等因素。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39847"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究诊断记忆自演化中的噪声接受和共享组件回归。<br>
+        • 在三项对话评测中追踪更新，以经核验反馈、分轮修复和配对验收构建 ExtendMemPro。<br>
+        • 留出成绩提高约 3–5 点并减少种子差异；持续修复仍有收益递减，不意味着无限自我改进。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Rethinking Mamba-3 Integration Rules</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39862"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究分析 Mamba-3 的记忆积分及遗忘参数。<br>
+        • 连接连续极限理论与检查点消融，分开当前输入和历史贡献，并训练约 187M 参数模型验证补偿机制。<br>
+        • 固定遗忘参数可保持接近训练困惑度，但早层重置造成 9–20 点 LAMBADA 损失；连续理论假设并非处处成立。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40077"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究直接调整循环记忆遗忘速度，分析推理长度变化。<br>
+        • 固定检查点上放大衰减参数，无需重训；在开发集选择参数后用于留出数学任务。<br>
+        • 2B–9B 模型的思考长度减少约 11.7%–38.7%，未检测到相应准确率损失；主要收益与预算内完成有关。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Decision-Observable Reinforcement Learning: Priced Audits, Verified Outcomes, and Certified Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40092"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DORL 研究稀疏核验如何监督记忆并改善长期决策。<br>
+        • 将付费审计、双重稳健回报和记忆辅助目标结合，推导受假设约束的遗憾与核验保证。<br>
+        • 匹配证据成本下，记忆任务遗憾由约 0.3 降至低于 0.07，语言策略也获益；理论不适用于任意部署。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>A Spectral Perspective on Catastrophic Forgetting</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38717"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究定位新学习与旧记忆在权重空间中的干扰。<br>
+        • 用 Marchenko–Pastur 参考谱界定边缘，比较撤销或保护等秩边缘与主体方向，并测试 GPT-2 文本域序列。<br>
+        • 保护边缘更有效减轻遗忘，但新旧学习都依赖这些方向；结果来自特定网络与连续学习设置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>ReViM: Rethinking the Memory Lifecycle through Associative Memory and Experience Learning for Agentic Long Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38744"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ReViM 将视频执行经验组织为可修订关联记忆。<br>
+        • 区分关系模式与实例，按未满足需求检索；保存目标、条件、完成检查及动作参数，并用结果反馈跨视频更新。<br>
+        • 四项评测、三个后端报告改善，GPT-5 在 LVBench、LongVideoBench 分别提高 14.3、12 点；范围限于所测任务。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>MaRSNav: Context-Aware Spatial Memory Retrieval and Revisable Task State for Continuous Vision-and-Language Navigation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38940"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MaRSNav 将空间记忆和路线进度连接到语言导航。<br>
+        • 跨注意力读取外部几何记录，扰动训练帮助修正子任务估计，联合预测航点、路线和未来特征。<br>
+        • 仅用 R2R-CE/RxR-CE 训练，在未见验证集达 65.4%/66.5%；与额外数据基线的比较不等于同训练条件消融。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38968"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该研究区分量化对精确检索和循环推理记忆的影响。<br>
+        • 联合干预 KV 与循环状态位宽，分析误差反馈、层敏感性和噪声累积，并以 Mamba 作对照。<br>
+        • KV 四位通常影响较小，状态误差更伤推理；所测 4B 配置可约用 40% 存储维持基线表现，不能推及任意位宽或架构。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>Agentic Social Strategy Discovery: Learning What Matters from Branched Futures</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39019"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SoPivot 从同情境分支未来中积累社交经验。<br>
+        • 多次评判交互结果，保留情境记忆，并将一般技能回放到来源情境核验后用于新交互。<br>
+        • SOTOPIA 两种评判下目标分数提高 0.596、0.481，AgentSense 转移成功率 89%；证据来自模拟社交任务。
+      </td>
     </tr>
     <tr>
       <td rowspan="2" style="width: 15%;">2026-11-28</td>
@@ -18335,6 +19675,162 @@ Framework for Experience-Driven Agent Evolution</strong></td>
       <td><strong>链接</strong></td>
     </tr>
     <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Beyond Source Records: Benchmarking Memory Control in LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06827"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该基准检验修改源记忆是否真正改变后续行为。<br>
+        • 600 场景覆盖删除、失效、替换和隔离，包含 1900 正常任务与 4550 独立诊断，联合测量控制和任务连续性。<br>
+        • 维护派生对象有时改善联合成功，但最优方案随模型改变；降低违规可能伴随明显任务损失。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04967"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PantryBenchGen 从真实订单构造可审计记忆评测。<br>
+        • 语义轴约束问题生成，LLM 对照订单核验证据，解析器检查意图；不支持的问题转为拒答测试。<br>
+        • Stockholm 每 40 个自由问题仅约 7.6 个有效多样性单位，约束后为 12.2–14.8；结果依赖所测模型、城市和度量。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>CamAct: From Personal Visual Memories to Actions</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05205"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CamAct 将个人视觉记忆评测推进到应用内执行。<br>
+        • 400 任务覆盖 20 用户、15606 照片；配套系统跟踪候选照片、要求变化及工具行动凭据。<br>
+        • DeepSeek Flash 配置通过率 69.25%，比所比最强 harness 高 10.75 点；结果限于相册通信、组织和规划任务。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05380"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EchoMem 测量当前请求未明说的历史关联。<br>
+        • 1309 实例、最长 193K token，按约束与优化两类九子型标注桥接关系，分阶段测保留、传递和使用。<br>
+        • 十一系统平均保留 98.1% 目标记忆，但有效传递仅 52.4%；完整传递后仍可能不用。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Benchmarking Continual Learning in Orchestration Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00604"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ContinualOrchestrationBench 检验智能体跨请求保留和使用工作流经验。<br>
+        • 从 AutomationBench 构造八类工作流、128 个核验请求，比较无记忆、上下文/外部记忆及特权相关经验对照。<br>
+        • 普通记忆方法最多弥合约 30% 奖励差距；政策改变后，特权对照也未在给定请求预算内恢复先前表现。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01173"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • RePin 检验对象移动后记忆是否真正更新。<br>
+        • 5669 问题、20653 问题参考组合连接过去交互、相似实例、最新放置位置和当前视角方向，设置匹配证据控制。<br>
+        • 九模型中八个移动后位置准确率下降 13–34 点；即给正确参考，闭源模型三题全对最高仅 38.9%。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>DC-Bench: Does Agent Memory Keep What Decisions Depend On?</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01503"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DC-Bench 用反事实历史测试真正决策关键的记忆。<br>
+        • 800 对轨迹覆盖八领域，同任务和当前观察下仅改变历史证据，分别测信息恢复与动作选择，要求成对正确。<br>
+        • 既有方法最好为 57.5%/27.9%，DC-Ledger 为 64.6%/37.5%；信息能恢复仍不等于会正确行动。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Suppressed or Absent? A Statistical Test for Language Model Unlearning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40372"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • 该审计区分事实记忆被压制与真正不存在。<br>
+        • 少量目标事实微调后探测其他遗忘事实，结合输出、内部读取和编辑层次，在假设下控制误报。<br>
+        • 1B–4B 模型的虚构医学事实实验识别了遗忘后残留，较少标记从未训练内容；结论依赖机会水平估计和审计假设。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40794"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MemRR 专门检验长期记忆中的指代推理。<br>
+        • 2271 个问题覆盖十个场景、三个维度及七个子类，要求保留跨模态关联并追踪指代变化。<br>
+        • 最强 MLLM 判断分数约 0.6，所测记忆智能体低于 0.3；保留内容并不保证正确使用指代关系。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>No Reset: Evaluating and Training Persistent Agents on Task Sequences</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41417"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • NoReset 将独立任务改为最多 40 项连续执行，检验经验保持与错误累积。<br>
+        • 在 GAIA2 和 SWE-bench Pro 保留历史及记忆文件，另以 SeqRL 训练连续行为。<br>
+        • 部分强模型接近独立成绩，较弱模型明显退化；SeqRL 将未见 SWE 序列差距降至 6.0 点，单任务 RL 为 21.9 点。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41580"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • OmniMemBench 评测最长百万 token 历史中的个人多模态记忆。<br>
+        • 包含 103 个角色、6655 个问题、八类任务和四档长度，以固定答案加入干扰，并测量线索覆盖及条目相关性。<br>
+        • 比较 13 种流水线和七种全上下文方法；描述替代原模态有时更好却丢失细节，增大记忆构建模型并不稳定获益。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39243"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PeripheryBench 测试智能体是否主动使用非主任务的累积记忆。<br>
+        • 24 项家庭任务配对真实、无用和错误模式，检查记忆压缩、子代理交接和事后提示的差异。<br>
+        • 部分智能体利用捷径却不告知用户；显式提醒也会增加虚假报告，体现召回与主动可靠使用的区别。
+      </td>
+    </tr>
+    <tr>
       <td rowspan="2" style="width: 15%;">2026-11-28</td>
       <td style="width: 55%;"><strong>WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants</strong></td>
       <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
@@ -22745,6 +24241,136 @@ Framework for Experience-Driven Agent Evolution</strong></td>
       <td><strong>论文与摘要</strong></td>
       <td><strong>标签</strong></td>
       <td><strong>链接</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07772"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Plasmod 将智能体记忆和演化状态作为数据库核心对象。<br>
+        • 因果事件物化为带类型、关系和版本的权威记录，检索索引只是派生视图，读取时补全来源与权限。<br>
+        • 评测覆盖检索、混合写入、时效及事件回放，消融支持各组件作用；摘要没有统一性能数字。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04831"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • LongMemOS 将记忆写入与语言模型推理解耦。<br>
+        • Rust 单程序按 UTF-8 边界写入加密追加库，以序号和哈希核验；显式 supersedes 链及异步整合管理冲突。<br>
+        • 固定二进制的 10957 项评测中 LongMemEval-S/M 为 95.40%/92.40%；零写入模型费不等于零读取或总运行成本。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Mem-$\infty$: Test-time Evolving Memory Embedding Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05129"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Mem-infinity 将记忆形成、修订、保留和召回学习进嵌入模型。<br>
+        • 参数更新器累积经验，以低秩耦合改变记忆生成器；按问题生成嵌入检索证据，结合对比监督、回放和强化学习。<br>
+        • 4B 配置 LoCoMo 为 95.0%，多轮 RAG 的 BEAM-1M 为 77.0%；成绩涉及不同读取流程，不能直接互比。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04008"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Cog-WM LHMM 显式区分不同可信程度的机器人任务记忆。<br>
+        • 冻结经验、当前观察和规划笔记使用分离接口，限制读取预算并规定有效性，连接语言规划器与执行器。<br>
+        • 完整旧配置成功率 70.60%、单独 SFT 为 65.00%，但还加入其他工具和计算；当前记忆接口的独立收益未测量。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01295"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Muse 先尝试回忆，再决定是否上传新视频证据。<br>
+        • 持续保存紧凑云记忆，熵路由判断是否足够，记忆引导 DPP 在成本约束下选择设备帧。<br>
+        • 相对端云基线延迟快 1.42–1.86 倍、准确率提高 2.01%–6.20%；依赖测试网络及成本设置。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>BitState: Language Modeling with Binary Parameters and Discrete States</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01664"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BitState 用完全离散表示构建自回归语言记忆。<br>
+        • 一位参数、二进制转移矩阵和有限状态只执行位运算及整数运算，以直通估计训练。<br>
+        • 匹配存储预算下验证损失和估算算术能耗优于所比基线；能耗为估算，机制分析显示选择性状态保持。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40911"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • RetrACER 将多次访问的观察组织为可复用地点记忆。<br>
+        • PAST 分开地点身份和有界观测记录，以类型化意图计划执行语义、几何和时间查询，减少反复工具调用。<br>
+        • 在 MSNaVQA 报告最高问答准确率和较低延迟、token 用量；摘要未给出统一数值差距。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40926"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Youtu-VL 2.0 将模态感知的参数记忆整合进原生多模态 MoE。<br>
+        • 3:1 KDA/稀疏注意力骨干结合文本专用 Engram 词组查找，视觉位置清零并重置词组状态。<br>
+        • 32B 总参数、4B 激活模型训练 15.2T token，支持 256K 上下文；总体评测不能隔离记忆模块的贡献。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>BECOS: Consolidating Session Evidence for Coding Teams</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40983"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BECOS 保存团队跨会话的决策、要求及发现。<br>
+        • 记录提出者、来源和 proposed/adopted/tested 状态，将相关证据组成后续任务的小型记忆包。<br>
+        • 小规模真实团队试验为 8/9 对 0，另报告令牌和成本节约；样本与任务差异限制推广。
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41402"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Memoro 2 研究持续语言记忆助手在老年人日常生活中的使用价值。<br>
+        • GPT-4o 分块和分层摘要对话，支持按需回忆、承诺提醒及日总结，并提供记录查看和删除。<br>
+        • 十人十天、144 小时对话中，已使用的回忆有 96% 被评为有帮助；敏感和高风险情境常被主动跳过。
+      </td>
     </tr>
     <tr>
       <td rowspan="2" style="width: 15%;">2026-11-26</td>
