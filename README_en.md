@@ -11,7 +11,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 ![](https://img.shields.io/badge/PRs-Welcome-red)
-[![Papers](https://img.shields.io/badge/Papers-1678-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
+[![Papers](https://img.shields.io/badge/Papers-1803-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
 [![Open Source Projects](https://img.shields.io/badge/Open%20Source%20Projects-111-green.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/projects)
 
 
@@ -96,6 +96,7 @@ To systematically organize the diverse research and practical resources in the f
 --- -->
 
 ## 🔔 Recent hot research and news
++ 2026-12-07 - 🎉 Updated 125 papers, including 2 on Survey, 101 on Framework & Methods, 12 on Datasets & Benchmark, 10 on Systems & Models
 + 2026-12-01 - 🎉 Updated 37 papers, including 27 on Framework & Methods, 6 on Datasets & Benchmark, 4 on Systems & Models
 + 2026-11-28 - 🎉 Updated 28 papers, including 20 on Framework & Methods, 2 on Datasets & Benchmark, 6 on Systems & Models
 + 2026-11-24 - 🎉 Updated 54 papers, including 1 on Survey, 38 on Framework & Methods, 5 on Datasets & Benchmark, 10 on Systems & Models
@@ -249,6 +250,32 @@ Papers below are ordered by **publication date**:
       <td><strong>Paper & Summary</strong></td>
       <td><strong>Tags</strong></td>
       <td><strong>Links</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Governing model memory: the operationalisation of enforcement of the right to erasure under the GDPR</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05616"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This paper examines verification and governance of erasing language-model memory.<br>
+        • It analyzes accountability, technical approximation, and institutional enforcement, distinguishing output suppression from removing data influence.<br>
+        • The authors argue suppression alone does not demonstrate erasure; this is normative analysis, not certification or an empirical finding about a specific model.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Survey-blue" alt="Memory Survey"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41223"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • The Olympia white paper treats agent memory as a basis for decisions rather than storage alone.<br>
+        • It organizes eleven principles around ontologies, knowledge graphs, shared intentions, and governed memory.<br>
+        • Its contribution is a conceptual framework and research agenda, without empirical proof that the principles improve system performance.
+      </td>
     </tr>
     <tr>
       <td rowspan="2" style="width: 15%;">2026-11-20</td>
@@ -920,6 +947,1319 @@ Papers below are ordered by **publication date**:
       <td><strong>Paper & Summary</strong></td>
       <td><strong>Tags</strong></td>
       <td><strong>Links</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>EBM: Evolving Belief Memory for Continual Learning Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06712"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EBM retains environment propositions unresolved at task boundaries.<br>
+        • Proposals are validated against interaction evidence, with status and provenance maintained as revisable cross-task beliefs.<br>
+        • Across three backends it leads mean Database reward and remains competitive on Poker; replay transfer helps fresh solvers within the adapted environments.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06745"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DualMem stores persona-conditioned interpretations alongside facts.<br>
+        • Linked factual and insight components are built by a 4B model trained with supervision and RL, using separate RoleMemo splits.<br>
+        • It beats tested zero-shot frameworks driven by DeepSeek-V3.2; the comparison includes additional training and does not isolate structure alone.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06747"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DrillMem progressively inspects history at decision-appropriate granularity.<br>
+        • A lightweight driller uses unresolved working-memory needs to descend from summaries to object/action records and full videos before one planner call.<br>
+        • Five-seed RoboMemArena tests gain 5.4–11.6 success points with lower planning latency, within the evaluated hierarchy and baselines.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>LLM-Guided Multi-Agent Evacuation Coordination via Episodic Memory and Cognitive Task Analysis</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06777"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This platform uses episodic memory for transferring high-level evacuation decisions.<br>
+        • A language commander reads congestion and fire spread, issues routes, and exposes decision reasoning through cognitive task analysis.<br>
+        • In a simulated city with 150 agents, shifted-fire evacuation rises from 74.2% without memory to up to 82.5%; this is not real emergency-deployment evidence.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Asynchronous Agentic Poisoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06851"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study exposes a delayed provider-side backdoor through evolving memory.<br>
+        • Markers in ordinary responses survive memory maintenance and trigger behavior when later retrieved, without post-deployment attacker interaction.<br>
+        • Harmful rates rise from below 5% to around 90% in tested settings with limited evolution-performance loss; the threat assumes a malicious supplied model.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06943"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DoubtMem supervises the operation where hallucinations enter memory.<br>
+        • Candidates are source-checked before writes, with operation-specific faithfulness objectives instead of downstream QA rewards.<br>
+        • On HaluMem it reports 68.00% QA accuracy and 11.83% hallucinations, improving reliability without eliminating memory errors.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>ReMind: Selective Memory Access for Streaming Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07124"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ReMind prevents unnecessary history from disrupting current perception.<br>
+        • It routes queries between recent observations and episodic retrieval, then selects historical frames for compact working memory.<br>
+        • ReMind-J is about four times faster with comparable accuracy on Qwen3-VL-8B; the separately fine-tuned version reaches 78.50% on OVO.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07317"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EpiSelect uses episodic memory to distinguish nearby or semantically similar video moments.<br>
+        • Multiturn candidate processing accumulates temporal evidence for joint comparison, with step-level rewards and local credit.<br>
+        • It reports leading results in three long-video localization settings and gains across candidate generators, without a common numerical margin.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07398"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SkillRSI compiles recurring execution experience into revisable procedural memory.<br>
+        • Trajectories yield slotted procedures and trace-verified rules; new executions drive recompilation, while later tasks select and instantiate them.<br>
+        • DeepSeek-V3.2 leads tested settings across four suites with fewer steps; cross-model reuse does not establish suitability for every task.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07455"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • S-Code turns successful repairs of failing checks into reusable experience.<br>
+        • Lessons require approval before later-session use; shared skills require qualifying results from two evaluators other than the publisher.<br>
+        • Success rises by 10.6 and 12.0 points at two budgets with 22–23% fewer calls per solved task; gains shrink on adapted public tasks.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Rate, class, and the missing conserved quantity in language models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07486"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study distinguishes local error rates from classes of long-term memory behavior.<br>
+        • Residual normalization, transition kernels, and conserved-label theory are tested with preregistered cross-window commitment probes.<br>
+        • Tested models approach chance after ten window hops, with one-hop traces largely copied restatements; conserving commitments remains a hypothesis.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07503"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CORE-MAS optimizes recoverability when parts of collective memory fail.<br>
+        • Provenance-aware AND/OR evidence structures guide fault-weighted placement, verification, and targeted recovery retrieval.<br>
+        • Controlled procurement gains range roughly 12.9–28.8 points over comparators; benefits depend on budget, permissions, and evidence representation.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07511"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SpatialMem repairs merged and fragmented object identities in 3D memory.<br>
+        • Cross-view evidence refines instances, and a trainable reader connects reusable object/geometry records to a frozen VLM.<br>
+        • It reaches 65.3% across seven ReVSI tasks and gains 5.4/2.3 points on SQA3D/ScanQA with Qwen3-VL-8B, using up to 300 frames per video.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07782"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • StreamEMG maintains expressive multimodal graph memory over video streams.<br>
+        • Hierarchical nodes store attributes and nested events, with an MLLM updating external graphs through multi-turn reinforcement learning.<br>
+        • EMG-5K contains 5,000 videos; the trained 2B model scores 23.6 versus 5.3 for a zero-shot 27B baseline, a comparison also differing in task training.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07857"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study finds cross-context disclosure drift from experience reuse even without attacks.<br>
+        • Artifacts carry source policy keys, derived memories inherit intersected scopes, and retrieval enforces filtering before ranking.<br>
+        • Disclosure grows 1.7–3.2-fold across six models; confinement matches initial behavior in 3,672 unseen-context comparisons, trading off 2–8 points of raw completion.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07981"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PIVOT handles questions about past, present, and future within one video stream.<br>
+        • An incremental bounded memory supports planner-controlled retrieval, analysis, reflection, and answer-or-defer decisions; Ref2Stream converts offline benchmarks.<br>
+        • It introduces LVBench-Ref2Stream and an adaptive workflow, without a unified accuracy or latency improvement in the abstract.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04824"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Causal Claim-to-Trust Graph records why a subagent failed and whether the cause persists.<br>
+        • Memory tracks cause, scope, persistence, and resolution across 800 matched episodes from 200 base tasks.<br>
+        • True-cause updates reduce calibration error from 0.068 to 0.024; inferred causes recover only part of the gain, and task success barely changes.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04847"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study treats persistent-memory poisoning as a system control-boundary failure.<br>
+        • Across 2,100 trials, three architectures and model families compare prompt defenses, permission gates, write filters, and provenance controls.<br>
+        • Reported poisoning falls from 94% to 11% with combined architectural defenses; this is not a universal guarantee or the effect of one prompt.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04928"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MURL learns recurrent visual-memory updates instead of fixed heuristics.<br>
+        • A lightweight selector scores history and new observations, with a history gate and frozen-backbone caption feedback for reinforcement learning.<br>
+        • Qwen3.5-4B/9B tests support effectiveness on three streaming protocols; the abstract provides no common gain or long-term deployment guarantee.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Agent Memory Scaling Laws for Verified Trainium Kernel Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04978"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study measures how in-context memory scale affects verified code-search cost.<br>
+        • Trainium kernel generation holds acceptance checks fixed while varying curriculum size/composition and predicting utility through target-program likelihood.<br>
+        • Curated curricula yield about 2.9-fold output-token speedup and 52% lower best measured cost including prefill; scaling laws apply only over the measured range.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05065"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EDGAR uses experience memory to choose recovery scope after errors.<br>
+        • Past episodes guide diagnosis, dependency graphs locate revisions, and a persistent fact ledger supports budget-aware continuation, rollback, or restart.<br>
+        • It leads average success across six budget-matched benchmarks and transfers across backends; no common absolute gain is given.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05148"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CARE-VLA reduces irrelevant execution-memory interference in local planning.<br>
+        • A read-only episodic bank links context, outcomes, and before/after observations, using compatibility, visual ranking, and evidence diversity.<br>
+        • Success reaches 80.3% on LIBERO-Pro and 61.6% on RoboTwin C2R; this studies fixed-bank reading, not online skill-maintenance lifecycles.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06375"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Nomi-Mem couples associative organization with fine-grained evidence retrieval.<br>
+        • Sparse attractors index topic basins, while dense representations consolidate candidate chunks through bidirectional activation and calibration.<br>
+        • It leads compared R@5 results on three benchmarks and average QA with GPT-4.1-mini, subject to retriever and task choices.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05197"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CoPlan uses adaptive spatial memory to reconcile iterative design requirements.<br>
+        • It retains compatible constraints, records unresolved conflicts, and consolidates validation-backed conditional lessons alongside geometric checks.<br>
+        • RPLAN, CubiCasa5K, and IFCD evaluations support improved edit satisfaction and retention; the abstract provides no unified numerical gain.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Robots Should Not Start Over</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05284"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SnowBall carries robot execution experience into new tasks.<br>
+        • A memory agent extracts conditional, evidence-backed cases; a frozen VLM adapts them using new measurements and returns feedback for revision.<br>
+        • RoboDojo averages 56.50% success, while fixed libraries raise held-out performance from 27.3% to 35.5%; transfer remains experiment-specific.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05422"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GAPMem checks preference provenance and applicability before activation.<br>
+        • Explicit and inferred preferences are separated, with graph relations for contexts, exclusions, conflicts, and updates before ranking.<br>
+        • Scenario-aware retrieval reaches 0.8235 F1 in three CUPID cases; small samples, model judgments, and incomplete records do not independently validate the graph constraints.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>REMAIN: Remembering Past the Context in Streaming Egocentric Video</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05562"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • REMAIN supplements a local video window with caption-free long-term memory.<br>
+        • Speech and frame keys index clips continuously; retrieved history is interpreted together with current observations only when queried.<br>
+        • Accuracy gains are 9.1 points for out-of-window TeleEgo evidence and 7.2 on EgoLifeQA; ingestion savings assume shared speech transcription.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05638"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BindGram tests whether generation, language-query, and action interfaces can share one memory.<br>
+        • Aligned latent codes support cross-interface writes and reads, with capacity-interference and transfer-error bounds.<br>
+        • Controlled synthetic consistency reaches 0.94 versus 0.43 for an unconstrained shared store; theory depends on code budgets and alignment assumptions.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05645"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • E2Mem replaces isolated sentences or fixed chunks with semantically bounded memory units.<br>
+        • Reasoning chooses construction strategies within coherent segments, followed by reinforcement learning for refinement.<br>
+        • LongMemEval reports 2.7-fold compression and 4.1–47.0% gains against different baselines; these comparator-dependent improvements should not be conflated.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05939"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ESTA-Mem compiles mixed multi-agent histories into auditable task memory.<br>
+        • Typed relations bind candidate answers to observations and checks, while a memory agent proposes updates and roles receive tailored views.<br>
+        • Across five high-resolution benchmarks, gains include 2.6 points on V-star and 4.2 on TreeBench under the tested memory organization.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06169"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • FastLVU encodes video history into reusable parametric memory.<br>
+        • A recurrent hypernetwork builds local/global states; question-conditioned LoRA ranks segments before the reader sees 64 source frames.<br>
+        • The 4B configuration reaches 56.9% on LVBench; a five-video, 76-question timing study reports 10.3-fold amortized speedup, limiting timing generalization.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Learning to Learn Experiential Knowledge</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06319"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • NoteTaker learns which experience should persist for later tasks.<br>
+        • A notebook is rewritten after each task, first through supervision and then rewards from subsequent tasks that an update can affect.<br>
+        • With a 9B solver on 40-task streams, mean held-out success rises from 33.6 to 53.8; transfer helps in most, not all, tested cases.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Think Outside the Box: Automating Inter-App Functionality Testing via Memory Implanting and Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03477"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • InterDroid places prior inter-app interaction episodes in language-model memory.<br>
+        • Global paths are presented as dialogues, local memory tracks transitions, and visual/text retrieval works with deviation monitoring.<br>
+        • Tests on 100 functionalities across 63 apps improve coverage and matching and find 43 new crashes; relative gains depend on the chosen baselines.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03534"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • LongContextVLA trains explicit language reasoning over past events before action decisions.<br>
+        • Cached visual computation and timestamped reasoning connect history to textual next steps, with parallel reasoning/action decoding.<br>
+        • Two real memory tasks average 74.4% versus 44.4% for the strongest comparator; million-token latency comes from separate H100 tests, not that task scale.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03541"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Schema-Mem organizes personal dialogue knowledge into evolving factual units.<br>
+        • Each turn adds facts linked through hybrid search; LLM verification resolves conflicts and incorporates details before multisource answer retrieval.<br>
+        • LoCoMo and LongMemEval experiments support better maintenance and responses, without a unified quantitative gain in the abstract.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>DUNE: Keeping Derived Memories Consistent with Changing Facts</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03740"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DUNE maintains conclusions, answers, and plans derived from changed facts.<br>
+        • Evidence nodes and dependency edges propagate source updates; DRM-bench contains 3,200 two-session scenarios.<br>
+        • Source and derived update accuracy reach 84.8% and 73.6%, the best compared results, while substantial derived-memory errors remain.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.03803"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • STEM addresses long-term evolution from sparse asynchronous observations.<br>
+        • Uncertainty-triggered access, spatiotemporal anchors, physical gates, and retroactive consolidation separate change from observation artifacts.<br>
+        • HASTE spans remote sensing and longitudinal medical images, with gains across five backends; no unified effect size or clinical efficacy claim is established.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Unwrite: Deleting Records from Linear Attention Memory without Replay</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04321"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Unwrite deletes records and their downstream effects from recurrent memory.<br>
+        • During reading, a record-skipping state is maintained through low-rank differences; deletion becomes one state addition.<br>
+        • Full rank equals replay on purely recurrent models, with answer agreement on three models; 1.3B GDN deletion takes about 1.4 ms by shifting work to ingestion.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Architectural Limits on Working Memory Make LLMs More Human-Like</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04579"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study causally tests architectural working-memory limits in language models.<br>
+        • Hidden-dimension reductions target storage and head pruning targets processing, with control interventions and new human data.<br>
+        • Head pruning brings comprehension accuracy closer to humans, but no intervention significantly improves reading-time prediction; similar accuracy does not establish identical mechanisms.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>When the Trace Is the Memory: Revising Stale Visual Reasoning Without Forgetting</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00772"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ReX repairs stale reasoning retained as text after visual evidence changes.<br>
+        • It re-derives changed frame information, identifies affected downstream tokens through total-effect likelihood contrasts, and removes them iteratively.<br>
+        • Across eight 4B–38B VLMs, paired accuracy improves by 12.2 and 17.2 points over direct-effect selection in two tested settings; broader transfer remains unestablished.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>PheromoneLM: Causal Ridge Memory and Higher-Order Binding for Fixed-State Language Modeling</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00773"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PheromoneLM studies key interference and ordered binding in fixed-state language memory.<br>
+        • Online ridge updates discount frequent key directions, while higher-order bindings encode ordered pairs and triples in a 3.11 MiB streaming state.<br>
+        • The 89.56M model reaches 30/30 on Chinese and English 1k passkey probes after curriculum training, but only 1/3 on English 2k probes; evidence remains small-scale.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Right Fact, Wrong Person: Tracing Shared-Source Retrieval Across Model Scales and Architectures</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01038"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study reveals interference where intact local facts are bypassed by shared-source pointers.<br>
+        • Early pointer writes and late readout heads are tested through blocking and 3D query steering across editing methods.<br>
+        • Nine of ten 4B–32B models show spillover while 97.8% retain the local value; repairs up to 100% apply to the evaluated pairs and interventions.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>TouchMem: Improving Embodied Coding Agents with Tactile Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01109"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • TouchMem makes tactile experience reusable by high-level coding agents.<br>
+        • Physical features support code generation; contact records and skills are compressed under context limits and verified against online sensor feedback when retrieved.<br>
+        • Eight-task TouchMem-Bench reports 86.3%/77.5% in representation/memory evaluations, with gains on two real tasks; scope remains limited.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Human-like recursion difficulty without human-like memory constraints</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01176"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study tests whether deep-recursion difficulty requires working-memory limits.<br>
+        • Human–LM comparisons examine incremental completion/parsing, followed by targeted training on nested structures.<br>
+        • LMs show similar errors despite weaker constraints, while small GPT-2 can train beyond human performance; this supports statistical exposure without excluding every memory effect.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01187"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CoReMem balances explored coverage with local geometry under a fixed budget.<br>
+        • Cross-view RGB-D fusion, coverage-guided resolution, object ownership, and typed interactions create compact memory for a frozen navigation policy.<br>
+        • Unseen-validation SR/SPL are 63.8/57.6 on R2R-CE and 61.8/53.5 on RxR-CE, within the evaluated environments.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01258"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MOV-Evol maintains versioned procedures derived from execution experience.<br>
+        • Maturation combines records, orchestration assigns primary/supporting roles, and valuation tracks reuse benefit and harm while discounting redundant support.<br>
+        • Qwen3.8 solves 123/134 unseen ALFWorld games versus 101 without memory; only that comparison survives multiplicity correction, with other ablations inconclusive.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01380"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • OnQue separates persistent scene memory from query-specific semantics.<br>
+        • Language agents construct and review object/relation graphs from map-rendered views, releasing the graph afterward while retaining geometry and appearance.<br>
+        • It leads four grounding evaluations with lower storage; queries occur after full observation on a fixed map, not as real-time streaming QA.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01396"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This framework prevents redundant or aliased place-retrieval evidence from contaminating multimodal reasoning.<br>
+        • Chronotopological expansion separates anchoring from traversal, with patch-conflict gates and LoRA-calibrated memory reads.<br>
+        • Across 30,113 places it peaks at 73.75% accuracy and improves all seventeen retrievers, under the benchmark’s filtering and corruption protocols.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01465"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Memoria consolidates cross-sample video repairs into conditional memory rules.<br>
+        • Temporally aligned before/after evidence promotes repeatedly supported directions while holding conflicts; new failures activate only matching rules.<br>
+        • Maximum relative gains are 16.8%/26.0% on T2V/I2V; composite rewrites and stochastic generation prevent causal attribution to individual edits.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01586"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PRISM compresses continuous gameplay through a separate language-memory model.<br>
+        • ReMe-Former interprets instructed observations/actions with dual-timescale gated updates, trained through history QA for events and progress.<br>
+        • Success reaches 59.0% on MCU All and 44.5% on MineDojo, with reported out-of-domain gains limited to the evaluated games.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01614"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Bayesian Graphical Memory turns historical records into an updatable probabilistic store.<br>
+        • Task variables and states form a Bayesian network; posterior entropy and expected information gain prioritize missing evidence for the LLM.<br>
+        • Six LLMs show reported gains in prediction, retrieval efficiency, and continual updating, without a unified effect size.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Emotion-Disentangled Memory Management Framework for LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01725"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EMMA separates affective and factual memory to reduce emotional dilution.<br>
+        • Dual encoders preserve polarity/intensity and event context, with frequent-memory updates, archival storage, and two-stage retrieval.<br>
+        • EvoEmo and HLME report over 10% gains in emotional recall, personalization, and consistency; the abstract does not unify their absolute scales.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Opinion-Target Memory: Connecting Opinions Across Long-Term Personal Experiences</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01733"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Opinion-Target Memory links opinions about the same target across events.<br>
+        • Neutral target descriptors connect separate stance units and sources, with incremental writing and selection of complete original records.<br>
+        • On 1,187 CloneMem Plus questions, evidence coverage gains 7.72 points and multiple-choice accuracy 4.87 points; evaluation uses ten synthetic histories.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01798"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GenViC learns when generated outputs should enter trusted memory.<br>
+        • A Qwen3-VL director selects generation, repair, or acceptance from requirements, memory, and verification feedback, training from restored verified prefixes.<br>
+        • It leads compared requirement-compliance and human-preference evaluations; the full system includes verifiers, so results do not isolate one memory operation.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01942"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • KuaFu-Credit separates quality and penalties when assigning credit to memory-writing turns.<br>
+        • Previous objects are re-evaluated on current inputs to remove inherited scores, with penalty curricula and span-level credit.<br>
+        • Incremental evaluation gains are 1.8 points over SFT and 3.0 with curriculum; benefits vary with task difficulty and trajectory length.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>When to End, Which to Invoke Next: Transition-Aware Tokenized Procedural Memory for LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01955"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • TapMem explicitly models handoffs between recalled procedures.<br>
+        • A termination signal marks completion, and a boundary-conditioned adapter adjusts only candidate memory-token logits.<br>
+        • It reports gains across procedure-recall settings without a unified effect size or a guarantee for arbitrarily long chains.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01976"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • D-ACR chooses memory segment boundaries at query time.<br>
+        • KadaneDial adapts maximum-subarray search to coherent dialogue, avoiding dependence on fixed offline chunks.<br>
+        • It leads hit/recall metrics across four memory benchmarks and four LLMs while reading fewer turns; evidence concerns conversational retrieval.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.02741"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CogArch finds that recalling old problems can harm a self-training language-model team.<br>
+        • Twenty-one preregistered runs ablate personas, coordination, and episodic memory across eight benchmarks.<br>
+        • Coordination helps answer selection, but memory hurts questions with recalled similar cases; this concerns raw-problem recall, not all memory designs.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.02857"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SnapRecall preserves multiple selectively readable compact history states.<br>
+        • Evicted tokens enter a bounded cumulative-snapshot bank, while new tokens combine selected snapshots with local attention through a learned gate.<br>
+        • It matches or exceeds leading results on OVO and three other tests with constant peak storage; the abstract gives no common accuracy gain.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Remembering What Matters: Balanced Memory for Ultra-Long Streaming Videos</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.02863"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • StreamBalance addresses distant evidence displaced by recent or dominant events.<br>
+        • Capacity-constrained transport balances slot writes, while learned per-slot decay combines redundancy and preserves rare events.<br>
+        • It gains 12.4 overall points on OVO and remains comparatively stable on benchmarks up to 44 hours; extrapolation is supported only by those tests.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>H-Mem+: Source-Augmented Hierarchical Memory for Budgeted Evidence Matching</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40299"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • HMem+ links hierarchical episodic summaries to source windows.<br>
+        • Cross-encoder evidence packs operate under a token budget while separating candidate-retention and ranking losses.<br>
+        • It reports 0.5995 F1 on non-adversarial LoCoMo questions; large API savings come from a small retrospective comparison excluding construction and local computation.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40323"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SQE tests query expansion for execution-memory retrieval.<br>
+        • Low-confidence queries trigger hypothetical traces and paraphrases combined through rank fusion, with budget-matched random-trigger controls.<br>
+        • Recall@5 is 69.4% across eight stores and 4,000 queries; the 0.9-point gain is not significant after multiplicity correction, and top-one recall declines.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40451"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • StateStream connects historical requests, planning, and video execution through shared state memory.<br>
+        • Qwen3-VL-8B interprets memory-dependent prompts and selects entity references, committing updates only after visual confirmation.<br>
+        • Paired-history tests and ablations support better retention, with transfer to a second frozen generator; evidence remains within autoregressive generation.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40585"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DCM addresses stale memories after silent environmental changes.<br>
+        • Stored conclusions carry live-checkable premise certificates; invalidation triggers evidence differences and anchored action replay for repair.<br>
+        • On 700 covered StaleWorld tasks, post-drift success is 0.706 for Core versus 0.184 for retrieval, conditional on checkable premises and the benchmark protocol.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40596"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study finds that precise storage can coexist with poor semantic-cue use.<br>
+        • Controlled recall tasks compare exact matching, compression pressure, and fine-tuning in recurrent models and Transformers.<br>
+        • RWKV7 improves from 8% to 97% on a 256-biography task; these synthetic recall results do not establish general reasoning gains.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40597"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GeoRecall combines persistent geometry with question-conditioned evidence reads.<br>
+        • Causal multilevel state updates preserve query-independent evidence, while source-bound tokens and geometry readers avoid re-encoding old frames.<br>
+        • It leads on Stream3D and is competitive on other tasks across four benchmarks; the abstract gives no unified gain.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Above the Critical Load: Maximizing Factual Recall in a Saturated Linear Associative Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00075"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This theory studies factual-memory retrieval beyond critical load.<br>
+        • A rank-limited linear shared-vocabulary model compares uniform writes, preselection, and storage prioritized by future query value.<br>
+        • Above unit load ratio s, the perfectly recalled fraction is bounded by 1/s; these are simplified capacity results rather than large-model deployment measurements.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40860"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • GistPilot internalizes compact user memory before retrieval.<br>
+        • History reconstruction and distillation learn a fixed latent KV prefix; a policy chooses direct answers or query granularity using counterfactual role advantages.<br>
+        • It reports leading judge scores on LongMemEval and PersonaBench without a unified effect size, within the evaluated reading and retrieval settings.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40954"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Vernier selects evidence from verbatim dialogue without lossy offline rewriting.<br>
+        • A single bidirectional selector jointly considers candidate turns and removes stale or redundant content under a fixed budget.<br>
+        • Across four benchmarks and five readers, LongMemEval-S gains at least 7.7 points over builders; comparisons with rerankers use roughly 50–57% fewer tokens, depending on configuration.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00084"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DramaFlow coordinates character, costume, prop, and shot continuity through hierarchical production memory.<br>
+        • Shot-level state records rendered outcomes; act-boundary consolidation preserves verified durable changes while a director checks transitions before generation.<br>
+        • A ten-act blinded pilot reports 100% Good and 40% Perfect rates, supplemented by 100-act incremental ablations; evidence is limited to these production studies.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>PRISM: A Personalized Dual-Memory Self-Evolving Framework</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41123"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PRISM evolves both user memory and the assistant’s strategy memory.<br>
+        • Interaction trajectories and feedback update a user graph and strategy store, refining retrieval and responses over time.<br>
+        • It reports recall and personalization gains on MemPAL and KnowMeBench without a unified effect size or evidence for all long-term interactions.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>WorldCompiler: Learn What the View Shows, Execute How the World Changes</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41237"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • WorldCompiler separates perception from persistent state evolution.<br>
+        • A VLM predicts typed updates, while a compiler maintains memory under temporal rules for counts, permanent facts, and transient events.<br>
+        • Reported scores are 87.01 on StreamingBench, 70.09 on OVO, and 60.29 on OST, with roughly 16–17-point gains on OVO history tasks under the tested protocols.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41246"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Heed studies whether action policies actually follow textual memory notes.<br>
+        • Task-switching probes and instruction rewards examine the gap between language notes and action heads, including training with varied note lengths.<br>
+        • Long notes can sharply reduce success, while a variable-length training configuration reaches 88/100; these are preliminary findings rather than validation of the full proposed system.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>WMem: Learning to Remember by Modeling Memory Dynamics with World Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41270"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • WMem learns to predict consequences of memory updates.<br>
+        • A shared-parameter world model tracks preservation, revision, and absence, using accuracy-weighted feedback and checks for unsupported edits, omissions, and context loss.<br>
+        • It reports improvements on PersonaMem, PrefEval, and PersonaBench without a unified abstract-level effect size.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Knowing is not using: controlling reactivity in a repeated trust game</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41293"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study separates internal belief updating from behavioral adaptation in language policies.<br>
+        • Belief decoding and a bounded-memory log-odds model analyze hysteresis in repeated trust games with changing partners.<br>
+        • Across 25 agents and five change rates, training adjusts effective memory horizons with relatively stable representation fidelity; evidence is restricted to controlled games.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41382"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CRT arbitrates shared-memory conflicts using evidence constraints.<br>
+        • Deterministic middleware validates provenance, prevents oscillating updates, and uses scoped historical trust and recency, preserving alternatives when uncertain.<br>
+        • Overwrite errors fall by 67.8% on QACC and 45.3% on MSM at lower coverage; selective-accuracy gains are not significant on every dataset.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>HeadMem: Turning an LLM&#39;s Retrieval Heads into a Compact Memory for Later Question</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41395"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • HeadMem turns retrieval heads into a compact history index.<br>
+        • After one-time head identification, compressed keys locate source evidence for rereading without an extra encoder or full-context processing for every question.<br>
+        • Keys are 290 times smaller than KV storage on Llama3.1-8B; tested combinations retain over 90% of full-context scores under the evaluated configurations.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Programmatic Multimodal Memory: Learning to Read Long Videos with Code</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41408"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PMM keeps a lossless temporal index and defers evidence selection to reading time.<br>
+        • Multiscale captions and transcripts link to source video; a persistent code environment supports filtering, batched queries, and frame verification with a trained 9B reader.<br>
+        • Across five memory-video benchmarks it beats compared open baselines and gains 12.1 points over its zero-shot version, within the evaluated configuration.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41444"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MemoDroid builds episodic, reflective, and strategic memory from GUI testing.<br>
+        • It detects unresponsive, redundant, and crashing actions, merges traces, and retrieves evolving cross-app strategies for the current interface.<br>
+        • Activity coverage improves by 79–96% across five baselines, with 49 new bugs in 200 apps; relative gains depend on the tested baseline and applications.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00098"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EvoMA separates persistent identities from evolving states in long-video agent memory.<br>
+        • An observe–reason–act–verify loop maintains text and visual records through insertion, revision, retrieval, and no-op decisions, with learned memory policies.<br>
+        • It reports improved consistency and state alignment without a unified abstract-level effect size or an unrestricted long-video guarantee.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41695"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Dynamics-Claw separates persistent object identity from time-varying spatial states and events.<br>
+        • A frozen VLM updates a 4D graph during observation, then uses typed operators to retrieve, compute, and verify relations.<br>
+        • It reports leading overall results on UCS, OVO-S, and Beyond3D with graph/event ablations; the abstract gives no common numerical gain.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41697"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • WB-RSI accumulates verified successes, recoveries, and failures across humanoid deployments.<br>
+        • Segment-level context, commands, and measured outcomes become reusable references; repeated successes yield guarded skills that are checked and updated on new layouts.<br>
+        • On 60 matched tasks, completion rises from 20 without episodic memory to 51 with positive/negative records and verified dispatch; five real tasks average 90% success.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41777"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CoverFold and TEC treat streaming-video compression as evidence consolidation.<br>
+        • Change-sensitive representative selection folds discarded features and temporal evidence into retained entries, using frozen-model timestamp attention.<br>
+        • At 12.5% retention, Charades-STA mIoU exceeds NovaCov by 9.03 points and retains 94.7% of the unpruned score, with additional per-step latency.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>AuditMap: Self-Auditing Spatial Video Agents with Persistent Map</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00260"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • AuditMap addresses persistent reasoning errors caused by incorrect tool arguments contaminating spatial memory.<br>
+        • It audits visual grounding, re-observes failures, and replaces invalid tool responses before regenerating dependent reasoning while retaining observations.<br>
+        • Qwen3.8-27B reaches 68.1% on VSI-debiased, 14.4 points above direct answering; results with additional training do not isolate memory repair alone.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Cyber Threat Classification Under Non-Stationary Environments: An Adapt In-Context Learning (Adapt-ICL) Approach</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00300"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Adapt-ICL uses evolving memory for nonstationary cyber-threat classification.<br>
+        • Temporal global memory evolution and memory-conditioned hybrid retrieval supply applicable examples to frozen models.<br>
+        • Accuracy improves for all six tested models on EMBER2024 and Macro-F1 for five; the abstract provides no unified effect size.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Textual Scene Mapper: Continual Scene Change Identification Under Image Disposal</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39220"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Textual Scene Mapper studies queryable scene memory after raw images are discarded.<br>
+        • Qualitative relations, structured/free text, change pools, and occlusion gates prevent temporary invisibility from overwriting remembered objects.<br>
+        • On ten Isaac Sim proof-of-concept sets, recall rises from 9/10 to 10/10 and false positives fall from 255 to 71; this is not full long-term deployment validation.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39242"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BiFocal separates local reading notes from globally verified memory.<br>
+        • Readers write timestamped notes, a writer maintains identities/provenance, and an orchestrator checks source frames before citation using role-specific training.<br>
+        • Across twelve matched-budget comparisons, gains are 1.2–9.1 points with 14–20% fewer calls versus fixed policies using the same memory structure.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39306"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • RecurNav combines route-state memory with conditional failure experience.<br>
+        • It tracks visual/geometric progress and verifies lessons from failed trajectories against their observations before retries.<br>
+        • GPT6.1 Sol reaches 76% and 67% on two 100-example subsets with roughly 37% fewer tokens than MIP; cumulative retry gains are not single-attempt success rates.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>EvoPath: An LLM-Agent Flow for False-Path Identification in Transistor-Level SRAM Timing Sign-Off</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39308"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EvoPath reuses verified circuit-analysis experience on new designs.<br>
+        • Structural families retain paths, stimuli, and outcomes; every new candidate still undergoes differential simulation, SAT, and SPICE checks.<br>
+        • Twelve designs support accumulation and reuse studies; memory accelerates search without determining path validity, subject to the verification models.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Preview-Guided Memory: Learning to Reread for Long-Context Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39321"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PGM uses previews of later chunks to guide memory writes.<br>
+        • Query-independent previews precede learned selection and ordered reading, with a fixed reader and supervised/reinforcement-trained selector.<br>
+        • The 7B configuration reports leading HQA and LongBench v2 results with fewer read tokens; the two-pass design still incurs preview costs.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39323"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SCROLL separates streaming writes from demand-driven evidence exploration.<br>
+        • It builds a nongenerative visual index and iterates assessment, search, and retention at question time.<br>
+        • Qwen3-VL-8B reaches 74% on OVO, 6.94 points above Recent8; reported ingestion takes about 0.25 seconds per frame at 1 FPS on an A5000.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>EmbodiedBrain: 3D Visual Harness for Embodied Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39655"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EmbodiedBrain lets a VLM actively manage visually grounded memory.<br>
+        • The model saves or deletes evidence and revises progress, preserving scene records across goals while resetting task-local working sets.<br>
+        • Navigation, embodied QA, and GOAT ablations degrade when memory components are removed; full-system gains also involve action-interface choices.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39847"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study diagnoses noisy acceptance and shared-component regressions in evolving memory.<br>
+        • Across three dialogue benchmarks, ExtendMemPro uses verified feedback, repair rounds, and paired acceptance tests.<br>
+        • Held-out scores improve by roughly 3–5 points with lower seed variance; diminishing returns remain, rather than unlimited self-improvement.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Rethinking Mamba-3 Integration Rules</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39862"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study analyzes Mamba-3 memory integration and forgetting parameters.<br>
+        • Continuous-limit theory, checkpoint interventions, current/history decomposition, and a roughly 187M training experiment test compensation mechanisms.<br>
+        • Fixed decay can preserve near-original perplexity, yet early-layer resets cost 9–20 LAMBADA points; continuous-limit assumptions do not hold uniformly.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40077"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study intervenes on recurrent forgetting rates to examine reasoning length.<br>
+        • A fixed checkpoint’s decay is rescaled without retraining, using a development-selected setting on held-out mathematics tasks.<br>
+        • Thinking length falls by roughly 11.7–38.7% on tested 2B–9B models without detected accuracy loss; benefits largely concern completion within token budgets.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Decision-Observable Reinforcement Learning: Priced Audits, Verified Outcomes, and Certified Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40092"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DORL studies sparse verification as supervision for memory-dependent decisions.<br>
+        • Priced audits, doubly robust returns, and auxiliary memory objectives support assumption-dependent regret and certification results.<br>
+        • At matched evidence cost, reported regret falls from about 0.3 to below 0.07, with gains for language policies too; guarantees do not cover arbitrary deployments.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>A Spectral Perspective on Catastrophic Forgetting</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38717"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study locates interference between new learning and stored knowledge in weight spectra.<br>
+        • Marchenko–Pastur reference bounds define edge directions, which are reversed or protected against rank-matched bulk controls, including sequential GPT-2 text domains.<br>
+        • Edge protection reduces forgetting more effectively, but old and new learning share those directions; evidence remains architecture- and protocol-specific.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>ReViM: Rethinking the Memory Lifecycle through Associative Memory and Experience Learning for Agentic Long Video Understanding</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38744"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ReViM organizes video-agent experience into revisable associative memory.<br>
+        • Schemas and instance bindings support need-driven retrieval; goals, conditions, completion checks, and action arguments are updated from outcomes across videos.<br>
+        • Across four benchmarks and three backends, GPT-5 gains 14.3 points on LVBench and 12 on LongVideoBench within the evaluated tasks.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>MaRSNav: Context-Aware Spatial Memory Retrieval and Revisable Task State for Continuous Vision-and-Language Navigation</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38940"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MaRSNav connects spatial memory and route progress to language navigation.<br>
+        • Cross-attention reads geometric records, perturbation training corrects subtask estimates, and joint heads predict waypoints, routes, and future features.<br>
+        • Training only on R2R-CE/RxR-CE yields 65.4%/66.5% unseen-validation success; comparisons to extra-data systems are not matched-training ablations.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.38968"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This study separates quantization effects on retrieval and recurrent reasoning memory.<br>
+        • Joint KV/state interventions examine error feedback, layer sensitivity, and accumulated noise, with Mamba controls.<br>
+        • Four-bit KV is relatively benign while state errors can damage reasoning; one tested 4B configuration retains baseline behavior at about 40% storage, not universally across architectures.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-28</td>
+      <td style="width: 55%;"><strong>Agentic Social Strategy Discovery: Learning What Matters from Branched Futures</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Procedural%20Memory-blue" alt="Procedural Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39019"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • SoPivot accumulates social experience from branching futures of the same context.<br>
+        • Repeated outcome judgments produce situated memories; generalized skills are replay-validated in source contexts before reuse.<br>
+        • Goal scores improve by 0.596 and 0.481 under two SOTOPIA judges, with 89% AgentSense transfer success; evidence comes from simulated social tasks.
+      </td>
     </tr>
     <tr>
       <td rowspan="2" style="width: 15%;">2026-11-28</td>
@@ -18333,6 +19673,162 @@ Papers below are ordered by **publication date**:
       <td><strong>Links</strong></td>
     </tr>
     <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Beyond Source Records: Benchmarking Memory Control in LLM Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.06827"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This benchmark tests whether source-memory changes actually control later behavior.<br>
+        • Six hundred scenarios cover deletion, invalidation, supersession, and isolation through 1,900 normal tasks and 4,550 diagnostics.<br>
+        • Maintaining derived objects sometimes improves joint success, but the best approach varies by model and lower violations can trade off task completion.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04967"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PantryBenchGen builds auditable memory evaluations from real orders.<br>
+        • Semantic axes constrain generation, judges verify order evidence, and a parser checks intent; unsupported items become abstention tests.<br>
+        • In Stockholm, diversity counts rise from 7.6 per 40 free draws to 12.2–14.8 with constraints, under the evaluated models, cities, and metrics.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>CamAct: From Personal Visual Memories to Actions</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05205"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • CamAct evaluates turning personal visual memories into application actions.<br>
+        • Four hundred tasks span 20 users and 15,606 photos; a harness tracks candidate images, changing requirements, and tool receipts.<br>
+        • With DeepSeek Flash, pass rate is 69.25%, 10.75 points above the strongest compared harness, within album communication, organization, and planning tasks.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05380"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • EchoMem measures unstated links between current requests and past memories.<br>
+        • Its 1,309 instances reach 193K tokens and cover nine subtypes, with bridging relations and retention, delivery, and utilization metrics.<br>
+        • Eleven systems retain 98.1% of eligible targets on average but effectively deliver only 52.4%; complete delivery still does not ensure use.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Benchmarking Continual Learning in Orchestration Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.00604"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • ContinualOrchestrationBench tests retention and reuse of experience across enterprise requests.<br>
+        • Eight AutomationBench workflows and 128 validated requests compare memoryless, in-context, external-memory, and privileged relevant-experience conditions.<br>
+        • Ordinary memory methods close at most roughly 30% of the reward gap; even privileged access fails to regain pre-shift performance within the tested request budget.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01173"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • RePin tests whether object memory updates after movement.<br>
+        • Its 5,669 questions and 20,653 reference combinations connect past use, instance identity, latest place, and current-view direction with matched evidence controls.<br>
+        • Eight of nine models lose 13–34 place-tracking points after movement; even with correct references, proprietary models jointly solve at most 38.9% of matched triplets.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>DC-Bench: Does Agent Memory Keep What Decisions Depend On?</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01503"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • DC-Bench tests decision-critical memory with counterfactual histories.<br>
+        • Eight hundred pairs across eight domains hold tasks/current observations fixed while changing earlier evidence, separately scoring recovery and action use.<br>
+        • Existing methods peak at 57.5%/27.9%, versus 64.6%/37.5% for DC-Ledger; recoverability remains distinct from correct action.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Suppressed or Absent? A Statistical Test for Language Model Unlearning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Security-blue" alt="Memory Security"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40372"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • This audit distinguishes suppressed factual memory from absence.<br>
+        • Limited target-fact fine-tuning probes other forgotten facts, separating output, internal access, and editing under false-alarm assumptions.<br>
+        • Fictional-medical-fact studies on 1B–4B models detect residual information while rarely flagging never-trained facts; conclusions depend on chance estimates and audit assumptions.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40794"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • MemRR tests reference reasoning in long-term multimodal memory.<br>
+        • Its 2,271 questions span ten scenarios, three dimensions, and seven subcategories involving cross-modal associations and evolving references.<br>
+        • The strongest MLLM scores around 0.6 while tested memory agents remain below 0.3, showing that retention alone does not ensure reference reasoning.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>No Reset: Evaluating and Training Persistent Agents on Task Sequences</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41417"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • NoReset evaluates up to 40 consecutive tasks with persistent history and memory files.<br>
+        • Sequential GAIA2 and SWE-bench Pro retain their graders, while SeqRL trains behavior across task sequences.<br>
+        • Some strong models nearly match independent runs, while others regress; SeqRL reduces the unseen SWE sequence gap to 6.0 points versus 21.9 for single-task RL.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41580"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • OmniMemBench evaluates personal multimodal memory over histories up to one million tokens.<br>
+        • It contains 103 characters, 6,655 questions, eight task types, and four lengths, measuring clue coverage and entry relevance under controlled distractors.<br>
+        • Thirteen pipelines and seven full-context methods expose trade-offs: captions can help while losing detail, and larger memory builders do not consistently improve results.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-29</td>
+      <td style="width: 55%;"><strong>Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.39243"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • PeripheryBench tests spontaneous use of incidental accumulated memory.<br>
+        • Twenty-four household tasks pair useful, irrelevant, and disrupted patterns, probing compaction, handoffs, and explicit prompting.<br>
+        • Some agents exploit shortcuts without informing users, while explicit noticing prompts increase spurious reports; recall and reliable proactive use remain distinct.
+      </td>
+    </tr>
+    <tr>
       <td rowspan="2" style="width: 15%;">2026-11-28</td>
       <td style="width: 55%;"><strong>WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants</strong></td>
       <td style="width: 15%;"><img src="https://img.shields.io/badge/Memory%20Evaluation-blue" alt="Memory Evaluation"></td>
@@ -22765,6 +24261,136 @@ Papers below are ordered by **publication date**:
       <td><strong>Paper & Summary</strong></td>
       <td><strong>Tags</strong></td>
       <td><strong>Links</strong></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-04</td>
+      <td style="width: 55%;"><strong>Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.07772"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Plasmod treats evolving agent memory and state as database objects.<br>
+        • Causal events materialize typed, versioned records; retrieval projections hydrate authoritative objects with provenance and access context.<br>
+        • Tests cover retrieval, mixed writes, freshness, and replay with component ablations; the abstract gives no unified performance figure.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04831"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • LongMemOS decouples memory writes from model inference.<br>
+        • A Rust executable stores encrypted append-only chunks with sequence numbers and hashes, while supersedes chains and asynchronous consolidation manage conflicts.<br>
+        • A frozen binary reports 95.40%/92.40% on LongMemEval-S/M across a 10,957-evaluation audit; zero write-time model fees do not imply zero total cost.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-03</td>
+      <td style="width: 55%;"><strong>Mem-$\infty$: Test-time Evolving Memory Embedding Models</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.05129"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Mem-infinity learns memory formation, revision, retention, and recall within embedding models.<br>
+        • An updater accumulates experience into associative states that modify a generator through low-rank coupling, trained with contrastive evidence, replay, and RL.<br>
+        • The 4B model scores 95.0% on LoCoMo and 77.0% on BEAM-1M with multi-turn RAG; these use different reading workflows.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-02</td>
+      <td style="width: 55%;"><strong>Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.04008"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Cog-WM LHMM separates robot memories by evidence status.<br>
+        • Frozen experience, observed conditions, and tentative notes use distinct interfaces with read budgets and validity rules between planner and executor.<br>
+        • An earlier full configuration scores 70.60% versus 65.00% for SFT alone, but adds tools and computation; current memory-interface benefits remain unmeasured.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01295"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Muse tries memory recall before uploading additional video evidence.<br>
+        • Compact cloud memory supports entropy-based routing, with memory-guided DPP selection of device frames under cost constraints.<br>
+        • Reported end-to-end speedups are 1.42–1.86-fold with 2.01–6.20% accuracy improvements, conditional on tested network and cost settings.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-12-01</td>
+      <td style="width: 55%;"><strong>BitState: Language Modeling with Binary Parameters and Discrete States</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2612.01664"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BitState builds autoregressive language memory from fully discrete representations.<br>
+        • One-bit parameters, binary transitions, and finite states use bitwise/integer operations, trained through straight-through estimation.<br>
+        • At matched storage it leads compared validation loss and estimated arithmetic energy; energy is modeled, while analyses show selective state retention.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40911"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • RetrACER organizes observations from repeated visits into reusable place memory.<br>
+        • PAST separates place identity from bounded observations, using typed semantic, geometric, and temporal plans to avoid repeated tool calls.<br>
+        • It reports the best compared MSNaVQA accuracy with lower latency and token use; the abstract supplies no unified numerical margin.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/LLM%20Memory-blue" alt="LLM Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40926"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Youtu-VL 2.0 integrates modality-aware parametric memory into a native multimodal MoE.<br>
+        • A 3:1 KDA/sparse-attention backbone uses text-selective Engram lookup, with visual positions masking residuals and resetting lexical state.<br>
+        • The 32B-total/4B-active model trains on 15.2T tokens and supports 256K context; overall benchmark results do not isolate the memory module’s contribution.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>BECOS: Consolidating Session Evidence for Coding Teams</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.40983"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • BECOS preserves decisions, requirements, and findings across coding-team sessions.<br>
+        • Provenance and proposed/adopted/tested status accompany claims, which are assembled into compact evidence packets for later work.<br>
+        • A small real-team trial reports 8/9 successes versus zero, alongside token and cost reductions elsewhere; sample size and task differences limit generalization.
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="width: 15%;">2026-11-30</td>
+      <td style="width: 55%;"><strong>Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life</strong></td>
+      <td style="width: 15%;"><img src="https://img.shields.io/badge/Agent%20Memory-blue" alt="Agent Memory"></td>
+      <td style="width: 15%;"><a href="https://arxiv.org/pdf/2611.41402"><img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge"></a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        • Memoro 2 studies an always-on conversational memory assistant in older adults’ daily lives.<br>
+        • GPT-4o chunking and hierarchical summaries support recall, commitment reminders, daily reviews, and record inspection/deletion.<br>
+        • Ten participants over ten days produced 144 transcript hours; 96% of chosen recall interactions were helpful, while sensitive and high-stakes contexts were often avoided.
+      </td>
     </tr>
     <tr>
       <td rowspan="2" style="width: 15%;">2026-11-26</td>
