@@ -27755,6 +27755,7 @@ Systems below are ordered by **publication date**:
 | kgai | 2026-08-03 | ![GitHub Repo stars](https://img.shields.io/github/stars/kgaidev/kgai?style=social) | https://github.com/kgaidev/kgai<br>https://kgai.dev/?ref=awesome-ai-memory |
 | causal-memory | 2026-07-26 | ![GitHub Repo stars](https://img.shields.io/github/stars/JingxuanC/causal-memory?style=social) | https://github.com/JingxuanC/causal-memory<br>No official website |
 | ReasonGraph | 2026-02-22 | ![GitHub Repo stars](https://img.shields.io/github/stars/bgokden/reasongraph?style=social) | https://github.com/bgokden/reasongraph<br>https://memory.primaxiom.ai |
+| PMM | 2026-11-30 | ![GitHub Repo stars](https://img.shields.io/github/stars/Shadow-Weave/PMM?style=social) | https://github.com/Shadow-Weave/PMM<br>https://shadow-weave.github.io/PMM/ |
 
 ### 🎥 Multi-media resource
 
