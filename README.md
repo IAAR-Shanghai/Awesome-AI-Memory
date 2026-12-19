@@ -11,7 +11,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 ![](https://img.shields.io/badge/PRs-Welcome-red)
-[![Papers](https://img.shields.io/badge/Papers-1802-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
+[![Papers](https://img.shields.io/badge/Papers-1803-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
 [![Open Source Projects](https://img.shields.io/badge/Open%20Source%20Projects-111-green.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/projects)
 
 
@@ -18989,6 +18989,24 @@ Framework for Experience-Driven Agent Evolution</strong></td>
           • 该论文研究了大型语言模型(LLM)中的机器反学习及其评估的重要性,特别关注删除不需要或不必要的数据记忆。<br>
           • 它引入了带校准的反学习(UWC)来校准模型性能,并加强对不同反学习方法的评估。<br>
           • 该研究强调了选择适当评估指标的重要性,并推荐提取强度(ES)作为主要评估工具,以确保评估的准确性和鲁棒性。
+        </td>
+    </tr>
+    <tr>
+        <td rowspan="2" style="width: 15%;">2025-02-21</td>
+        <td style="width: 55%;"><strong>ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation</strong></td>
+        <td style="width: 15%;">
+            <img src="https://img.shields.io/badge/Parametric%20Memory-blue" alt="Parametric Memory">
+            <img src="https://img.shields.io/badge/Knowledge%20Conflict-brightgreen" alt="Knowledge Conflict">
+        </td>
+        <td style="width: 15%;"><a href="https://arxiv.org/pdf/2502.15543">
+            <img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge">
+        </a></td>
+    </tr>
+    <tr>
+        <td colspan="3">
+          • 针对检索增强生成中语言模型内部参数记忆覆盖外部上下文的问题，识别出与不忠实生成高度相关的中深层前馈网络（UA-FFNs），并通过激活缩放因果干预验证其对参数记忆表达的作用。<br>
+          • 提出 ParamMute 两阶段框架：在推理期抑制知识关键 FFN 子层激活并结合知识偏好校准模块，同时构建覆盖 6 个开放域 QA 数据集的自然知识冲突基准 CoFaithfulQA。<br>
+          • 在 LLaMA3 与 Qwen2.5 系列上的 CoFaithfulQA 与 ConFiQA 评测中，相比标准 RAG、提示/对比解码及微调对齐基线显著提升上下文召回率并降低参数记忆依赖；局限在于 CoFaithfulQA 假设检索上下文必然包含答案且抑制粒度为整层 FFN。
         </td>
     </tr>
     <tr>

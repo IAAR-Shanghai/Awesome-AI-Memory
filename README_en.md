@@ -11,7 +11,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 ![](https://img.shields.io/badge/PRs-Welcome-red)
-[![Papers](https://img.shields.io/badge/Papers-1803-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
+[![Papers](https://img.shields.io/badge/Papers-1804-blue.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/papers)
 [![Open Source Projects](https://img.shields.io/badge/Open%20Source%20Projects-111-green.svg)](https://github.com/IAAR-Shanghai/Awesome-AI-Memory/projects)
 
 
@@ -18987,6 +18987,24 @@ Papers below are ordered by **publication date**:
           • The paper examines machine unlearning in large language models (LLMs) and the importance of its evaluation, with a particular focus on removing undesirable or unnecessary data memories.<br>
           • It introduces Unlearning with Calibration (UWC) to calibrate model performance and strengthen the evaluation of different unlearning methods.<br>
           • The study emphasizes the importance of selecting appropriate evaluation metrics and recommends Extraction Strength (ES) as a primary evaluation tool to ensure accuracy and robustness in assessment.
+        </td>
+    </tr>
+    <tr>
+        <td rowspan="2" style="width: 15%;">2025-02-21</td>
+        <td style="width: 55%;"><strong>ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation</strong></td>
+        <td style="width: 15%;">
+            <img src="https://img.shields.io/badge/Parametric%20Memory-blue" alt="Parametric Memory">
+            <img src="https://img.shields.io/badge/Knowledge%20Conflict-brightgreen" alt="Knowledge Conflict">
+        </td>
+        <td style="width: 15%;"><a href="https://arxiv.org/pdf/2502.15543">
+            <img src="https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv" alt="Paper Badge">
+        </a></td>
+    </tr>
+    <tr>
+        <td colspan="3">
+          • Investigates why LLMs override retrieved context with internal parametric memory in RAG, localizing unfaithfulness-associated mid-to-deep FFNs (UA-FFNs) and confirming their causal role via activation scaling.<br>
+          • Proposes ParamMute, combining selective UA-FFN activation suppression with a plug-and-play knowledge preference calibration module, and introduces the CoFaithfulQA natural conflict benchmark across six QA datasets.<br>
+          • Improves contextual faithfulness and lowers Memorization Ratio over prompt, contrastive-decoding (COIECD), fine-tuning (SFT/KAFT), and alignment (C-DPO/DDR) baselines on CoFaithfulQA and ConFiQA; limited to sufficient-context settings and layer-level FFN suppression granularity.
         </td>
     </tr>
     <tr>
