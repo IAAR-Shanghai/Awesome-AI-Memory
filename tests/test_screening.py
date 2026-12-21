@@ -38,7 +38,16 @@ class ScreeningTests(unittest.TestCase):
                                strong_baseline='Matched-budget fixed episodic retrieval',
                                evaluation_setting='Held-out task families, repeated seeds',
                                quantitative_result='Synthetic fixture: 60 versus 45 percent success',
-                               evidence_adequacy_reason='Separate tasks and repeat trials test the bounded reuse claim'),
+                               evidence_adequacy_reason='Separate tasks and repeat trials test the bounded reuse claim',
+                               comparison_fairness='Same model, data and budget; remaining tool variability noted',
+                               robustness_evidence='Table 4: held-out environments and repeated-seed uncertainty',
+                               tradeoffs='Revision adds write latency; benefits limited to recurring tasks'),
+                           curation_evidence=dict(
+                               selection_value='Separates stale procedure correction from retrieval gains',
+                               closest_reference_url='https://arxiv.org/abs/2609.10000',
+                               incremental_value='Tests invalidation and repair absent in the fixed replay reference',
+                               decisive_evidence_locator='Section 4.2, Tables 3 and 4',
+                               verification_status='verified'),
                            experience_lifecycle='Executions form stored procedures, validated and reused across tasks')
         self.selected = [{'id': self.record['id']}]
 
@@ -168,6 +177,22 @@ class ScreeningTests(unittest.TestCase):
 
     def test_previous_policy_is_not_silently_upgraded(self):
         self.assertTrue(self.check(self.record | {'policy_version': '2026-10-09'}))
+
+    def test_unverified_curation_cannot_publish(self):
+        for value in (None, [], {}, {'verification_status': 'verified'}):
+            self.assertTrue(self.check(self.record | {'curation_evidence': value}))
+        for status in ('pending', 'hold', 'not_applicable', True, ''):
+            c = self.record['curation_evidence'] | {'verification_status': status}
+            self.assertTrue(self.check(self.record | {'curation_evidence': c}))
+        for field in screening.CURATION_FIELDS:
+            c = self.record['curation_evidence'] | {field: ''}
+            self.assertTrue(self.check(self.record | {'curation_evidence': c}))
+        for url in ('existing methods', 'https://', 'https://example.org', 'https://example.org/a b'):
+            c = self.record['curation_evidence'] | {'closest_reference_url': url}
+            self.assertTrue(self.check(self.record | {'curation_evidence': c}))
+
+    def test_old_pending_includes_require_new_review(self):
+        self.assertTrue(self.check(self.record | {'policy_version': '2026-12-07'}))
 
     def test_missing_or_duplicate_review(self):
         self.assertTrue(screening.validate(self.selected, [], []))
