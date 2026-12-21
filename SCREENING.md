@@ -1,6 +1,6 @@
 # 论文收录规则 / Paper screening policy
 
-Policy version: **2026-12-07**
+Policy version: **2026-12-21**
 
 ## 标题与摘要入口门槛
 
@@ -36,6 +36,18 @@ Policy version: **2026-12-07**
 - `systematic_review`：面向记忆的系统性综述，交代可核验的检索范围、检索/纳入方法、覆盖情况，并提供超出论文列表的比较框架、证据综合或缺口分析。新闻盘点、立场文章、白皮书和叙述性展望不通过自动收录。
 
 缺少这些证据但有具体可补核来源时 `hold`，写明待补章节、实验或版本；明确只是应用集成、无独立贡献或正文确认验证不足则 `exclude`。不把所有边界候选一律转成 hold，不因赶进度降低标准或批量套模板。
+
+## 精选价值与可核验性（2026-12-21 加严）
+
+以上条件是必要条件，**通过相关性和消融检查并不自动入库**。新增还必须通过以下门槛；同样适用于尚未发布的候选，旧的暂定 include 不能直接沿用。
+
+1. **值得单独保留的增量**：对照最接近的已收录论文及已有工作，回答“读者从这篇还能学到什么新的记忆机制、可靠结论或评测能力”。核查 README 和历史记录，保存最接近工作的可访问论文链接及具体比较。仅增加模块、调阈值、换模型/场景、扩大数据量、小幅总分改善或重述已知失败，不足以自动收录；几项小改动叠加也不等于独立价值。新机制、足以改变已有认识的诊断/负结果、能识别既有评测遗漏的能力、或有明确新综合结论的系统综述，才有精选价值。不得仅用“首次”“显著”“更全面”等作者用语作为判断。
+2. **归因和稳健性必须同时成立**：经验论文既要有记忆专门对照，又要有独立的稳健性证据。方法论文须与最接近且有竞争力的适用方法作可比比较，核查模型、信息访问、训练数据、token/计算预算及评测口径；不能用只去掉 memory 的弱对照替代。报告实际控制和剩余混淆，不能将不公平条件下的涨分归因于记忆。稳健性须来自重复运行/不确定性估计、独立数据或条件、或针对核心机制的敏感性验证，并定位具体结果；单次小样本、只挑最优结果、误差范围内小增益且无其他实质发现，不入库。专门评测/安全/机制诊断可用适合其问题的参照，但必须验证目标现象、排除替代解释并限定适用范围，不能因不适用排行榜而豁免稳健性。还须交代准确率、成本、延迟、存储或覆盖率等与主张相关的代价；牺牲覆盖率得到的提升不能写成普遍改进。不要求所有模型都涨分，也不以固定涨分比例、模型尺寸或任务数代替科学判断。
+3. **关键结论必须可复查**：用一条简明价值结论和一份紧凑证据记录串起“最接近工作 → 具体增量 → 决定性结果/证明/综合分析 → 限制”，均可定位到实际读过的公开原文。核心实验设置、比较口径或支撑结论的数据缺失，摘要/正文数字冲突未解决，或只能依赖宣传材料、私有演示和不可访问附录时，不能自动 include。存在明确待补来源则 hold 并列出缺什么；正文已确认贡献或验证不足则 exclude。不能把关键材料没读完写成证据缺失，不能靠不断扩写介绍为边界论文寻找收录理由。代码开源不是一刀切条件，也不要求复跑全部实验；公开论文必须足以核清其实际主张。
+
+为降低校验成本，保持完整召回与逐篇标题摘要判断，在初筛中明确的应用集成、重复结论或无独立价值候选直接 exclude，不下载全文求“补救”。仅有潜在精选价值的候选进入正文核验。必要正文仍不支持收录时及时结束审查，留下具体排除依据。不能设置机械名额、用工作量替代质量判断或漏掉检索窗口；零新增完全正常。
+
+新增 include 的 `curation_evidence` 为紧凑对象，必填 `selection_value`（值得单独保留的具体结论）、`closest_reference_url`（实际核对的最接近论文链接）、`incremental_value`（相对该工作的实质增量）、`decisive_evidence_locator`（关键表/图/定理/综合分析位置）、`verification_status: verified`。这些字段可引用 admission_evidence 中已记录的具体内容，无须重复长篇描述。`verified` 表示关键证据已读且一致，不代表独立复现。经验论文的 admission_evidence 额外必填 `comparison_fairness`（条件匹配及剩余混淆）、`robustness_evidence`（独立稳健性结果及定位）、`tradeoffs`（代价和适用边界）。机械字段检查只阻止缺项，不能证明增量、稳健性或可核验性真实成立。
 
 ## 流程技能的额外门槛
 
@@ -77,7 +89,7 @@ Policy version: **2026-12-07**
 
 ## 发布检查
 
-新增条目必须在 `screening/YYYY-MM-DD-review.json` 中附上人工筛选记录。历史记录结构可参考 [早期复核记录](screening/2026-09-30-review.json)，但新增记录必须使用 `policy_version: 2026-12-07` 并补齐本页要求的 `abstract`、`memory_focus_quote`、`memory_focus_reason`。保留历史记录原样，不应仅改版本号使旧结论通过新规则。
+新增条目必须在 `screening/YYYY-MM-DD-review.json` 中附上人工筛选记录。历史记录结构可参考 [早期复核记录](screening/2026-09-30-review.json)，但新增记录必须使用 `policy_version: 2026-12-21` 并补齐本页要求的 `abstract`、`memory_focus_quote`、`memory_focus_reason`。保留历史记录原样，不应仅改版本号使旧结论通过新规则。
 
 ```sh
 # 在仓库根目录运行；先 fetch 最新 main。
@@ -108,3 +120,5 @@ New admissions must additionally show a distinct contribution to memory itself r
 Abstract-only review cannot admit a paper. Read the relevant methods, evidence and limitations (definitions/proofs for theory; search and synthesis methods for reviews), retain an official same-ID body URL and SHA-256, and record a verbatim body quote with section/table/figure/theorem/page locator. Use the structured `admission_evidence` fields above. Empirical claims need memory-specific controls/interventions, a suitable strong baseline, concrete settings/results and evidence adequate to the claim. Theory needs formal claims, assumptions, proofs and a direct LM-memory mapping. Surveys must be systematic and offer evidence synthesis beyond a list; position papers, white papers and conceptual manifestos are excluded from automatic admission. Unknown but resolvable evidence stays on hold; clearly insufficient contributions/evaluations are excluded. Historical decisions remain historical, not silently upgraded to the new policy.
 
 Record concrete evidence for the model/agent, stored content, memory operations, central contribution and evaluation or argument. Use `include`, `exclude`, or `hold`; unresolved candidates stay outside the README. Report the actual reading depth. Run the publication gate above, preserve prior exclusion records, and require new evidence for reassessment. The gate checks evidence records and prevents silent reintroduction; it does not automate scientific judgment.
+
+From policy 2026-12-21, new and unpublished candidates must also demonstrate selection value beyond the closest existing work, with a checked paper link and decisive evidence locator in `curation_evidence`. Minor integration, narrow score improvements or repeated findings do not justify a separate entry. Empirical work needs both memory attribution and independent robustness evidence, fair competitive comparisons and explicit tradeoffs. Diagnostic, safety and evaluation work uses appropriate references and must rule out alternative explanations; it does not escape robustness requirements. Core claims must be checkable from accessible original evidence. Missing resolvable evidence stays on hold; confirmed insufficient contributions or validation are excluded. A verified record is not a replication claim. Screen out clearly inadequate candidates early without reducing retrieval coverage, and accept zero additions.

@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 
-POLICY_VERSION = '2026-12-07'
+POLICY_VERSION = '2026-12-21'
 MEMORY_SIGNAL = re.compile(r'\b(?:memory|memories)\b', re.I)
 TRACKS = {'agent_memory', 'llm_memory', 'procedural_memory', 'memory_evaluation',
           'memory_security', 'memory_survey'}
@@ -15,10 +15,13 @@ ADMISSION_COMMON = ('primary_memory_contribution', 'closest_prior_work',
                     'body_evidence_locator', 'limitations')
 ADMISSION_FIELDS = {
     'empirical': ('memory_specific_comparison', 'strong_baseline',
-                  'evaluation_setting', 'quantitative_result', 'evidence_adequacy_reason'),
+                  'evaluation_setting', 'quantitative_result', 'evidence_adequacy_reason',
+                  'comparison_fairness', 'robustness_evidence', 'tradeoffs'),
     'theoretical': ('formal_claim', 'assumptions', 'proof_locator', 'lm_memory_mapping'),
     'systematic_review': ('search_protocol', 'coverage', 'synthesis'),
 }
+CURATION_FIELDS = ('selection_value', 'closest_reference_url', 'incremental_value',
+                   'decisive_evidence_locator')
 ID = r'(?:\d{4}\.\d{4,5}|[a-z][a-z.\-]+/\d{7})'
 HASH = re.compile(r'[0-9a-f]{64}')
 
@@ -104,6 +107,18 @@ def validate(selected, reviews, history):
         for field in ADMISSION_COMMON + ADMISSION_FIELDS.get(kind, ()):
             if not nonempty(admission, field):
                 errors.append(f'{ident}: missing admission_evidence.{field}')
+        curation = r.get('curation_evidence')
+        if not isinstance(curation, dict):
+            curation = {}
+        for field in CURATION_FIELDS:
+            if not nonempty(curation, field):
+                errors.append(f'{ident}: missing curation_evidence.{field}')
+        if curation.get('verification_status') != 'verified':
+            errors.append(f'{ident}: decisive public evidence must be verified before inclusion')
+        reference = curation.get('closest_reference_url', '')
+        if not isinstance(reference, str) or not re.fullmatch(r'https?://[^/\s?#]+/[^\s]+', reference):
+            errors.append(f'{ident}: closest_reference_url must be a paper URL')
+        # Presence and URL shape are checks, not automatic scientific endorsement.
         if (r.get('track') == 'memory_survey') != (kind == 'systematic_review'):
             errors.append(f'{ident}: memory_survey requires systematic_review evidence and vice versa')
         if r.get('track') == 'procedural_memory' and not nonempty(r, 'experience_lifecycle'):

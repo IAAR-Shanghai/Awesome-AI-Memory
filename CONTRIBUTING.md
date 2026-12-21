@@ -8,7 +8,9 @@
 
 标题或官方摘要必须出现独立单词 `memory`/`memories`，且明确将记忆作为核心研究问题；两处都没有则默认排除。不得用正文中的零散提及、经验/技能复用、持续学习或遗忘等相邻概念替代。记录原始 `abstract`、原文 `memory_focus_quote` 与具体 `memory_focus_reason`；命中关键词仍须人工判断。
 
-2026-12-07 起采用精选准入：必须有区别于最接近已有工作的独立记忆贡献、与主张相称的专门证据，以及正文相关章节阅读。仅摘要核验不能 include；应用集成、整体系统涨分、少量演示及观点/白皮书不充分。按 SCREENING.md 填写 `admission_evidence`、官方正文链接、哈希和精确定位；证据类型分别为经验研究、形式理论或系统性综述。
+2026-12-21 起采用精选准入：必须有区别于最接近已有工作的独立记忆贡献、与主张相称的专门证据，以及正文相关章节阅读。仅摘要核验不能 include；应用集成、整体系统涨分、少量演示及观点/白皮书不充分。按 SCREENING.md 填写 `admission_evidence`、官方正文链接、哈希和精确定位；证据类型分别为经验研究、形式理论或系统性综述。
+
+新增还须提供 `curation_evidence`：相对最接近论文的精选价值、可访问链接、实质增量和决定性证据定位，关键材料已核清才标 `verified`。经验研究同时要求可比条件、独立稳健性证据与代价，分别填写 `comparison_fairness`、`robustness_evidence`、`tradeoffs`。小改动或重复发现不自动入库；执行完整初筛后仅深读潜在精选论文，允许零新增。尚未发布的旧候选须按新标准重新判断。
 
 在 `screening/YYYY-MM-DD-review.json` 保存逐篇人工判断与来源证据。流程技能须说明经验形成、持久保存、后续复用和验证/维护。已排除或待复核的 ID 再次提交须附新证据和 `reassessment`，保留历史记录。
 
@@ -18,7 +20,7 @@ Read [SCREENING.md](SCREENING.md) before adding papers. Include a human review r
 
 The official title or abstract must contain `memory`/`memories` and identify memory as the central research question. Record the original abstract, a verbatim `memory_focus_quote` and its `memory_focus_reason`. Adjacent topics and body-only mentions do not pass the entry gate.
 
-New inclusions use policy **2026-12-07**: require a distinct memory contribution, adequate memory-specific evidence and verified body reading. Abstract-only reviews cannot admit papers. Supply the typed `admission_evidence`, official body URL, hash and precise locator specified in SCREENING.md.
+New inclusions use policy **2026-12-21**: require a distinct memory contribution, adequate memory-specific evidence and verified body reading. Abstract-only reviews cannot admit papers. Supply the typed `admission_evidence`, official body URL, hash and precise locator specified in SCREENING.md.
 
 ### 1. 准备工作
 
