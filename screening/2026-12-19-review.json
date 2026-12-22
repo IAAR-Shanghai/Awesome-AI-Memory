@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2502.15543",
+    "title": "ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation",
+    "abstract": "Large language models (LLMs) integrated with retrieval-augmented generation (RAG) have improved factuality by grounding outputs in external evidence. However, they remain susceptible to unfaithful generation, where outputs contradict retrieved context despite its relevance and accuracy. Existing approaches aiming to improve faithfulness primarily focus on enhancing the utilization of external context, but often overlook the persistent influence of internal parametric knowledge during generation. In this work, we investigate the internal mechanisms behind unfaithful generation and identify a subset of mid-to-deep feed-forward networks (FFNs) that are disproportionately activated in such cases. Building on this insight, we propose Parametric Knowledge Muting through FFN Suppression (ParamMute), a framework that improves contextual faithfulness by suppressing the activation of unfaithfulness-associated FFNs and calibrating the model toward retrieved knowledge. To evaluate our approach, we introduce CoFaithfulQA, a benchmark specifically designed to evaluate faithfulness in scenarios where internal knowledge conflicts with accurate external evidence. Experimental results show that ParamMute significantly enhances faithfulness across both CoFaithfulQA and the established ConFiQA benchmark, achieving substantial reductions in reliance on parametric memory. These findings underscore the importance of mitigating internal knowledge dominance and provide a new direction for improving LLM trustworthiness in RAG. All codes are available at https://github.com/OpenBMB/ParamMute.",
+    "policy_version": "2026-12-07",
+    "decision": "include",
+    "direct": true,
+    "reason": "直接研究语言模型中深层 FFN 内部参数记忆的过激活与干扰机制，通过因果干预与选择性抑制降低参数记忆支配并评测上下文忠实度。",
+    "source_url": "https://arxiv.org/abs/2502.15543",
+    "source_sha256": "87492e6ea874986152abc994873ffc61441c2016e7b0dd908c0b6b8f330bfdf3",
+    "reading_scope": "abstract_and_selected_sections",
+    "sections_read": "Section 1, Section 2.1-2.2, Section 3.1-3.2, Section 4, Section 5, Section 6.1-6.2, Appendix A.3, Appendix A.14-A.16, Appendix B",
+    "body_source_url": "https://arxiv.org/html/2502.15543v4",
+    "body_source_sha256": "5d829866cc2b2b0a490496e5199463352282aaa25a22cfc36fe774423275034e",
+    "memory_focus_quote": "Experimental results show that ParamMute significantly enhances faithfulness across both CoFaithfulQA and the established ConFiQA benchmark, achieving substantial reductions in reliance on parametric memory.",
+    "memory_focus_reason": "摘要明确将降低对内部参数记忆（parametric memory）的依赖并分析导致不忠实生成的中深层 FFN 内部机制作为论文核心研究问题。",
+    "v1_utc": "2025-02-21T15:50:41Z",
+    "track": "llm_memory",
+    "target": "大语言模型内部中深层前馈网络（FFN）参数记忆机制",
+    "memory_content": "存储于中深层 FFN 参数中的事实性参数记忆（parametric memory）",
+    "memory_operation": "通过激活差异定位不忠实相关 FFN（UA-FFNs），在推理期对其输出施加缩放因子抑制参数记忆表达，并结合即插即用偏好校准模块平衡外部检索上下文与内部记忆。",
+    "centrality": "论文核心问题并非通用 RAG 管线集成，而是剖析语言模型内部 FFN 参数记忆如何压制准确外部证据，并通过因果干预与激活抑制调控内部记忆参与度。",
+    "evidence": "在 LLaMA3-8B-Instruct 及 LLaMA3.2/Qwen2.5 多尺度模型上完成 UA-FFN 因果 NLL 干预、跨子层消融（MHA/Parameter/Layer/Bottom/Mid/Random FFN）以及 CoFaithfulQA、ConFiQA 与 FaithEval 评测。",
+    "admission_evidence": {
+      "kind": "empirical",
+      "primary_memory_contribution": "定位并因果验证中深层 UA-FFNs 过激活是 RAG 中内部参数记忆干扰准确上下文的主因，提出可调节的 FFN 激活抑制与知识偏好校准机制（ParamMute）及自然冲突评测基准 CoFaithfulQA。",
+      "closest_prior_work": "对比解码类上下文忠实方法 COIECD、反事实微调方法 KAFT，以及偏好对齐方法 Context-DPO (C-DPO) 与 DDR。",
+      "difference_from_prior_work": "上述方法主要增强外部上下文利用或在输入/输出分布层对抗内部记忆，未直接定位和干预存储参数记忆的内部 FFN 子层；ParamMute 通过激活差异识别 UA-FFNs 并显式抑制其激活输出，在组件消融中优于抑制 MHA、整层 Transformer、随机/底层 FFN 及参数级编辑基线。",
+      "body_evidence_quote": "This confirms that internal memory representations in LLMs–particularly within specific FFNs–are not merely correlated with unfaithful generation, but actively responsible for their emergence.",
+      "body_evidence_locator": "Section 2.2, Section 6.1 (Table 2, Table 3), Section 6.2 (Table 4), Appendix A.3 (Figure 4), Appendix A.15-A.16 (Figure 9, Figure 10, Table 11)",
+      "limitations": "CoFaithfulQA 假设检索上下文必然包含充分答案，未覆盖检索失败引发的幻觉；激活抑制粒度为 FFN 层级而非更细粒度的单个神经元；实验受算力限制集中在 0.5B–14B 中等规模模型（Appendix B）。",
+      "memory_specific_comparison": "包含对 UA-FFNs 施加缩放系数 lambda in [0.0, 1.25] 的因果干预实验（Appendix A.3 / Figure 4）、对比 MHA/Parameter/Layer/Bottom/Mid/Random FFN 抑制策略的组件消融（Section 6.2 / Table 4），以及 w/o Suppression 与 w/o Adaptation 的模块消融。",
+      "strong_baseline": "Attr prompt、O&I prompt、COIECD（对比解码）、SFT、KAFT（反事实微调）、Context-DPO (C-DPO) 与 DDR（可微数据奖励对齐）。",
+      "evaluation_setting": "主实验采用 LLaMA3-8B-Instruct（抑制 N=8 个固定 UA-FFNs，lambda=0.0），在 CoFaithfulQA（6 个 QA 数据集自然冲突子集 D-）、域外基准 ConFiQA（3 个子集各 6,000 例）及 FaithEval 上评测 ConR、MemR 与 Memorization Ratio (MR)，并扩展至 LLaMA3.2-1B/3B 与 Qwen2.5-0.5B/1.5B/3B/7B/14B。",
+      "quantitative_result": "在 CoFaithfulQA 与 ConFiQA 上相对基准分别平均提升 6.17% 与 54.63% 的上下文忠实度；在 CoFaithfulQA 上相对 Vanilla RAG 平均提升 5% ConR 并降低 4% MemR；去掉抑制模块（w/o Suppression）导致 MemR 上升约 0.8%；随 lambda 从 1.0 降至 0.0，D- 子集 NLL 单调上升且 MemR/MR 持续下降。",
+      "evidence_adequacy_reason": "不仅报告端到端 RAG 指标，还通过跨层/跨子层消融、连续缩放因果干预和跨模型家族与参数规模扩展实验，将忠实度增益与参数记忆依赖下降直接归因于 UA-FFNs 内部记忆抑制。"
+    }
+  }
+]
